@@ -1,0 +1,17 @@
+/* Ajustes complementares sem substituir os estilos originais. */
+img { max-width: 100%; }
+#campos-empresa fieldset { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 16px 0; padding: 16px; min-width: 0; }
+#campos-empresa label { display: flex; flex-direction: column; gap: 6px; }
+#campos-empresa input { width: 100%; box-sizing: border-box; padding: 10px; }
+.termos-eventhub { max-width: 800px; margin: 30px auto; padding: 20px; font: 16px/1.6 Arial, sans-serif; }
+@media (max-width: 700px) {
+    .topo-dashboard, .acoes-topo { flex-wrap: wrap; gap: 10px; }
+    .container-dashboard { width: 100%; padding: 16px; box-sizing: border-box; }
+    .resumo-cards, .grade-conteudo, .grade-graficos, .linha-dupla { grid-template-columns: minmax(0, 1fr) !important; }
+    .grafico-largo { grid-column: auto !important; }
+    .painel-card, .card-metrica { min-width: 0; overflow-wrap: anywhere; }
+    .tabela-rolagem { overflow-x: auto; }
+    dialog { max-width: 94vw; max-height: 90vh; overflow: auto; box-sizing: border-box; }
+    input, select, textarea { max-width: 100%; box-sizing: border-box; }
+    #campos-empresa fieldset { grid-template-columns: minmax(0, 1fr); }
+}

@@ -1,0 +1,982 @@
+/* =========================
+   CONFIGURAÇÕES GERAIS
+   ========================= */
+
+/* Remove as margens e os espaçamentos padrões */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Define o comportamento da rolagem da página */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+/* Define a fonte e a cor de fundo da página */
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #ffffff;
+    color: #202b46;
+    line-height: 1.7;
+}
+
+/* Remove o sublinhado dos links */
+a {
+    text-decoration: none;
+}
+
+/* Centraliza o conteúdo e limita sua largura */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Estilo compartilhado pelas seções */
+.secao {
+    padding: 100px 0;
+}
+
+/* =========================
+   CABEÇALHO
+   ========================= */
+
+/* Define o fundo branco e a sombra suave do cabeçalho */
+.cabecalho {
+    width: 100%;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(32, 43, 70, 0.10);
+    position: relative;
+    z-index: 10;
+}
+
+/* Alinha a logo, os links e os botões na mesma linha */
+.cabecalho-conteudo {
+    min-height: 90px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+/* Mantém a logo no lado esquerdo */
+.marca {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+/* Define o tamanho da logo */
+.marca img {
+    display: block;
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Organiza os links do menu horizontalmente */
+.menu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 30px;
+}
+
+/* Define a fonte, o tamanho e a cor dos links */
+.menu a {
+    color: #514cf0;
+    font-size: 18px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: color 0.3s;
+}
+
+/* Muda a cor dos links quando o mouse passa por cima */
+.menu a:hover {
+    color: #3478f6;
+}
+
+/* Organiza os três botões lado a lado */
+.botoes-menu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 12px;
+}
+
+/* Define os estilos compartilhados pelos três botões */
+.botao-eventos,
+.botao-entrar,
+.botao-cadastrar {
+    display: inline-block;
+    padding: 11px 16px;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: center;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+/* Estiliza o botão Ver eventos */
+.botao-eventos {
+    color: #514cf0;
+    border-color: #514cf0;
+    background-color: #ffffff;
+}
+
+/* Muda a aparência de Ver eventos ao passar o mouse */
+.botao-eventos:hover {
+    background-color: #edf4ff;
+    color: #3478f6;
+    transform: translateY(-2px);
+}
+
+/* Estiliza o botão Entrar */
+.botao-entrar {
+    color: #3478f6;
+    border-color: #3478f6;
+    background-color: #ffffff;
+}
+
+/* Muda o fundo do botão Entrar ao passar o mouse */
+.botao-entrar:hover {
+    background-color: #f1f6ff;
+}
+
+/* Estiliza o botão Cadastrar */
+.botao-cadastrar {
+    color: #ffffff;
+    border-color: #3478f6;
+    background-color: #3478f6;
+    box-shadow: 0 5px 15px rgba(52, 120, 246, 0.18);
+}
+
+/* Escurece o botão Cadastrar ao passar o mouse */
+.botao-cadastrar:hover {
+    background-color: #2264df;
+    transform: translateY(-2px);
+}
+
+/* =========================
+   ETIQUETAS E TÍTULOS
+   ========================= */
+
+/* Estiliza as pequenas etiquetas acima dos títulos */
+.etiqueta {
+    display: inline-block;
+    margin-bottom: 18px;
+    padding: 7px 14px;
+    border: 1px solid #e5e9ff;
+    border-radius: 30px;
+    background-color: #f5f6ff;
+    color: #514cf0;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* Estiliza os títulos das seções */
+.titulo-secao {
+    max-width: 700px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+/* Define o tamanho dos títulos das seções */
+.titulo-secao h2 {
+    margin-bottom: 12px;
+    color: #202b46;
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+/* Destaca algumas palavras dos títulos */
+.titulo-secao h2 span,
+.sobre-texto h2 span,
+.contato-texto h2 span {
+    color: #514cf0;
+}
+
+/* Estiliza os textos abaixo dos títulos */
+.titulo-secao > p {
+    color: #737b91;
+    font-size: 15px;
+}
+
+/* =========================
+   BOTÃO PRINCIPAL
+   ========================= */
+
+/* Estilo padrão do botão principal */
+.botao-principal {
+    display: inline-block;
+    padding: 13px 22px;
+    border: 1px solid #3478f6;
+    border-radius: 12px;
+    background-color: #3478f6;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    transition: 0.3s;
+}
+
+/* Adiciona um efeito ao passar o mouse */
+.botao-principal:hover {
+    background-color: #2264df;
+    border-color: #2264df;
+    transform: translateY(-2px);
+}
+
+/* =========================
+   SEÇÃO INICIAL
+   ========================= */
+
+/* Define o fundo e o espaçamento da apresentação */
+.inicio {
+    padding: 85px 0 100px;
+    background: linear-gradient(135deg, #ffffff 55%, #f4f6ff 100%);
+}
+
+/* Organiza o texto e a imagem em duas colunas */
+.inicio-conteudo {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 65px;
+}
+
+/* Define a largura máxima do texto inicial */
+.inicio-texto {
+    max-width: 570px;
+}
+
+/* Estiliza o título principal */
+.inicio-texto h1 {
+    margin-bottom: 22px;
+    color: #202b46;
+    font-size: 45px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+/* Destaca a segunda parte do título */
+.inicio-texto h1 span {
+    display: block;
+    margin-top: 8px;
+    color: #514cf0;
+}
+
+/* Estiliza o parágrafo da apresentação */
+.inicio-texto > p {
+    margin-bottom: 28px;
+    color: #69738a;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Organiza os botões da apresentação */
+.inicio-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+}
+
+/* Estiliza o botão secundário */
+.botao-secundario {
+    display: inline-block;
+    padding: 13px 18px;
+    border-radius: 12px;
+    color: #514cf0;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+/* Muda o fundo do botão secundário */
+.botao-secundario:hover {
+    background-color: #f0f2ff;
+}
+
+/* Organiza o detalhe abaixo dos botões */
+.inicio-detalhe {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 32px;
+}
+
+/* Estiliza o ícone de coração */
+.detalhe-icone {
+    color: #514cf0;
+    font-size: 25px;
+}
+
+/* Estiliza o texto ao lado do coração */
+.inicio-detalhe p {
+    color: #737b91;
+    font-size: 13px;
+}
+
+/* Define o tamanho e a posição da imagem inicial */
+.inicio-imagem {
+    position: relative;
+    min-width: 0;
+}
+
+/* Estiliza a imagem de destaque */
+.inicio-imagem > img {
+    display: block;
+    width: 100%;
+    height: 450px;
+    border-radius: 25px;
+    object-fit: cover;
+    box-shadow: 0 20px 45px rgba(32, 43, 70, 0.15);
+}
+
+/* Cria a legenda sobre a imagem */
+.imagem-legenda {
+    position: absolute;
+    right: -15px;
+    bottom: 28px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    max-width: calc(100% - 20px);
+    padding: 14px 18px;
+    border: 1px solid #edf0f7;
+    border-radius: 13px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 25px rgba(32, 43, 70, 0.12);
+}
+
+/* Estiliza o símbolo musical */
+.imagem-legenda > span {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    place-items: center;
+    border-radius: 11px;
+    background-color: #fff5d8;
+    color: #d99b00;
+    font-size: 20px;
+}
+
+/* Define a cor e o tamanho do título da legenda */
+.imagem-legenda strong {
+    color: #202b46;
+    font-size: 12px;
+}
+
+/* Define a aparência do texto menor da legenda */
+.imagem-legenda p {
+    margin-top: 5px;
+    color: #7c879c;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+/* =========================
+   SEÇÃO QUEM SOMOS
+   ========================= */
+
+/* Organiza a imagem e o texto da seção */
+.sobre-conteudo {
+    display: grid;
+    grid-template-columns: 0.9fr 1fr;
+    align-items: center;
+    gap: 70px;
+}
+
+/* Define a área da imagem */
+.sobre-imagem {
+    min-width: 0;
+}
+
+/* Estiliza a imagem da seção Quem somos */
+.sobre-imagem img {
+    display: block;
+    width: 100%;
+    height: 400px;
+    border-radius: 25px;
+    object-fit: cover;
+    box-shadow: 0 15px 35px rgba(32, 43, 70, 0.10);
+}
+
+/* Estiliza o título da seção Quem somos */
+.sobre-texto h2 {
+    margin-bottom: 22px;
+    color: #202b46;
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+/* Estiliza os parágrafos da seção Quem somos */
+.sobre-texto p {
+    margin-bottom: 18px;
+    color: #69738a;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Afasta o botão do texto */
+.sobre-texto .botao-principal {
+    margin-top: 10px;
+}
+
+/* =========================
+   MISSÃO, VISÃO E VALORES
+   ========================= */
+
+/* Define o fundo da seção */
+.valores {
+    background-color: #f7f8ff;
+}
+
+/* Organiza os três cards */
+.valores-lista {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Estiliza cada card de valor */
+.card-valor {
+    padding: 35px 28px;
+    border: 1px solid #e9ebf7;
+    border-radius: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 25px rgba(32, 43, 70, 0.04);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Eleva o card quando o mouse passa por cima */
+.card-valor:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(32, 43, 70, 0.09);
+}
+
+/* Estiliza o ícone do card */
+.valor-icone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 20px;
+    border-radius: 18px;
+    background-color: #f0f1ff;
+    font-size: 30px;
+}
+
+/* Estiliza o título de cada card */
+.card-valor h3 {
+    margin-bottom: 12px;
+    color: #202b46;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+/* Estiliza o texto de cada card */
+.card-valor p {
+    color: #737b91;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* =========================
+   NOSSA EQUIPE
+   ========================= */
+
+/* Organiza os seis integrantes em três colunas */
+.equipe-lista {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Estiliza os cards dos integrantes */
+.card-equipe {
+    padding: 22px;
+    border: 1px solid #e9ebf7;
+    border-radius: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 25px rgba(32, 43, 70, 0.05);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Adiciona um efeito ao passar o mouse no card */
+.card-equipe:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(32, 43, 70, 0.10);
+}
+
+/* Define o espaço reservado para as fotos */
+.foto-equipe {
+    width: 100%;
+    height: 230px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    border-radius: 15px;
+    background-color: #f0f2ff;
+}
+
+/* Ajusta as fotos para preencher o espaço */
+.foto-equipe img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+/* Aproxima levemente a foto quando o mouse passa por cima */
+.card-equipe:hover .foto-equipe img {
+    transform: scale(1.04);
+}
+
+/* Estiliza os nomes dos integrantes */
+.card-equipe h3 {
+    margin-bottom: 5px;
+    color: #202b46;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+/* Estiliza as funções dos integrantes */
+.card-equipe p {
+    color: #737b91;
+    font-size: 13px;
+}
+
+/* =========================
+   LOCALIZAÇÃO
+   ========================= */
+
+/* Define o fundo da seção de localização */
+.localizacao {
+    background-color: #f7f8ff;
+}
+
+/* Cria a área reservada para o mapa */
+.mapa-reservado {
+    display: block;
+    width: 100%;
+    min-height: 300px;
+    padding: 25px;
+    border: 2px dashed #cdd2f7;
+    border-radius: 20px;
+    background-color: #ffffff;
+}
+
+/* Estiliza o texto dentro da área reservada */
+.mapa-reservado p {
+    color: #737b91;
+    font-size: 15px;
+    text-align: center;
+}
+
+.localizacao .mapa-reservado {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+}
+
+.localizacao #map-geolocalizacao {
+    display: block !important;
+    width: 100% !important;
+    height: 420px !important;
+}
+
+.localizacao .status-geo,
+.localizacao .geo-distancia {
+    display: block !important;
+    width: 100% !important;
+    text-align: center;
+}
+
+/* =========================
+   CONTATO
+   ========================= */
+
+/* Organiza o texto e o botão de contato */
+.contato-conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 45px;
+    border: 1px solid #e8eaff;
+    border-radius: 25px;
+    background: linear-gradient(135deg, #f7f8ff, #ffffff);
+}
+
+/* Limita a largura do texto de contato */
+.contato-texto {
+    max-width: 700px;
+}
+
+/* Estiliza o título de contato */
+.contato-texto h2 {
+    margin-bottom: 15px;
+    color: #202b46;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+/* Estiliza o parágrafo de contato */
+.contato-texto p {
+    color: #737b91;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* Evita que o botão seja comprimido */
+.contato-conteudo > .botao-principal {
+    flex-shrink: 0;
+}
+
+/* =========================
+   RODAPÉ
+   ========================= */
+
+/* Define o fundo do rodapé */
+.rodape {
+    margin-top: 100px;
+    padding: 40px 0;
+    border-top: 1px solid #eceef7;
+    background-color: #ffffff;
+}
+
+/* Organiza o conteúdo do rodapé */
+.rodape-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+}
+
+/* Define o tamanho da logo do rodapé */
+.marca-rodape img {
+    width: 155px;
+}
+
+/* Estiliza o texto do rodapé */
+.rodape-conteudo > p {
+    color: #737b91;
+    font-size: 13px;
+}
+
+/* Estiliza os direitos autorais */
+.rodape-conteudo .copyright {
+    margin-top: 8px;
+    color: #969caf;
+    font-size: 12px;
+}
+
+/* =========================
+   RESPONSIVIDADE
+   ========================= */
+
+/* Ajusta o layout para telas médias */
+@media (max-width: 1000px) {
+
+    /* Reduz os espaços do cabeçalho */
+    .cabecalho-conteudo {
+        gap: 15px;
+    }
+
+    /* Reduz o tamanho da logo */
+    .marca img {
+        width: 150px;
+    }
+
+    /* Aproxima os links do menu */
+    .menu {
+        gap: 18px;
+    }
+
+    /* Reduz o tamanho dos links */
+    .menu a {
+        font-size: 14px;
+    }
+
+    /* Reduz o espaçamento interno dos botões */
+    .botao-eventos,
+    .botao-entrar,
+    .botao-cadastrar {
+        padding: 10px 13px;
+    }
+
+    /* Reduz o espaço entre as colunas da apresentação */
+    .inicio-conteudo,
+    .sobre-conteudo {
+        gap: 35px;
+    }
+
+    /* Reduz o tamanho do título inicial */
+    .inicio-texto h1 {
+        font-size: 38px;
+    }
+}
+
+/* Ajusta o conteúdo para tablets e celulares */
+@media (max-width: 760px) {
+
+    /* Permite que os elementos do cabeçalho ocupem mais de uma linha */
+    .cabecalho-conteudo {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding-top: 18px;
+        padding-bottom: 18px;
+    }
+
+    /* Centraliza a logo */
+    .marca {
+        justify-content: center;
+        width: 100%;
+    }
+
+    /* Centraliza os links do menu */
+    .menu {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px 22px;
+    }
+
+    /* Centraliza os botões */
+    .botoes-menu {
+        justify-content: center;
+        width: 100%;
+    }
+
+    /* Reduz o espaçamento das seções */
+    .secao {
+        padding: 70px 0;
+    }
+
+    /* Coloca a apresentação em uma coluna */
+    .inicio-conteudo {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    /* Centraliza o texto inicial */
+    .inicio-texto {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    /* Centraliza a etiqueta */
+    .inicio-texto .etiqueta {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Centraliza os botões da apresentação */
+    .inicio-botoes {
+        justify-content: center;
+    }
+
+    /* Centraliza o detalhe abaixo dos botões */
+    .inicio-detalhe {
+        justify-content: center;
+    }
+
+    /* Reduz a altura da imagem de destaque */
+    .inicio-imagem > img {
+        height: 350px;
+    }
+
+    /* Coloca a seção Quem somos em uma coluna */
+    .sobre-conteudo {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    /* Ajusta a altura da imagem da seção Quem somos */
+    .sobre-imagem img {
+        height: 330px;
+    }
+
+    /* Centraliza o texto de Quem somos */
+    .sobre-texto {
+        text-align: center;
+    }
+
+    /* Reduz o tamanho do título de Quem somos */
+    .sobre-texto h2 {
+        font-size: 32px;
+    }
+
+    /* Organiza os cards em duas colunas */
+    .valores-lista,
+    .equipe-lista {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    /* Organiza o conteúdo de contato em uma coluna */
+    .contato-conteudo {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 30px;
+    }
+
+    /* Reduz o tamanho do título de contato */
+    .contato-texto h2 {
+        font-size: 27px;
+    }
+
+    /* Reduz o espaço antes do rodapé */
+    .rodape {
+        margin-top: 70px;
+    }
+}
+
+/* Ajusta o layout para celulares pequenos */
+@media (max-width: 480px) {
+
+    /* Reduz as margens laterais do conteúdo */
+    .container {
+        width: 92%;
+    }
+
+    /* Reduz o tamanho da logo */
+    .marca img {
+        width: 140px;
+    }
+
+    /* Aproxima os links do menu */
+    .menu {
+        gap: 12px 16px;
+    }
+
+    /* Reduz o tamanho dos links */
+    .menu a {
+        font-size: 13px;
+    }
+
+    /* Reduz o tamanho dos botões do cabeçalho */
+    .botao-eventos,
+    .botao-entrar,
+    .botao-cadastrar {
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+
+    /* Reduz o espaçamento da apresentação */
+    .inicio {
+        padding: 60px 0 70px;
+    }
+
+    /* Reduz o tamanho do título principal */
+    .inicio-texto h1 {
+        font-size: 32px;
+    }
+
+    /* Reduz o tamanho dos parágrafos */
+    .inicio-texto > p,
+    .sobre-texto p {
+        font-size: 14px;
+    }
+
+    /* Faz os botões da apresentação ocuparem a largura disponível */
+    .inicio-botoes {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    /* Ajusta as imagens */
+    .inicio-imagem > img {
+        height: 290px;
+    }
+
+    .sobre-imagem img {
+        height: 270px;
+    }
+
+    /* Ajusta a legenda da imagem */
+    .imagem-legenda {
+        right: 10px;
+        bottom: 10px;
+        left: 10px;
+        gap: 10px;
+        padding: 12px;
+    }
+
+    /* Reduz os títulos das seções */
+    .titulo-secao h2 {
+        font-size: 28px;
+    }
+
+    /* Organiza os cards em uma coluna */
+    .valores-lista,
+    .equipe-lista {
+        grid-template-columns: 1fr;
+    }
+
+    /* Reduz o espaçamento interno dos cards */
+    .card-valor,
+    .card-equipe {
+        padding: 25px 20px;
+    }
+
+    /* Ajusta a altura das fotos dos integrantes */
+    .foto-equipe {
+        height: 260px;
+    }
+
+    /* Reduz o tamanho da área reservada para o mapa */
+    .mapa-reservado {
+        min-height: 220px;
+    }
+
+    /* Ajusta o conteúdo de contato */
+    .contato-conteudo {
+        padding: 25px 20px;
+    }
+
+    /* Reduz o título de contato */
+    .contato-texto h2 {
+        font-size: 24px;
+    }
+}
+/* Marcadores independentes de imagens externas. */
+.geo-marcador { font-size: 26px; text-align: center; }
+
+
+/* =========================
+   AJUSTE DO ENQUADRAMENTO DAS FOTOS
+   ========================= */
+
+/* Segunda foto */
+.card-equipe:nth-child(2) .foto-equipe img {
+    object-position: center 35%;
+}
+
+/* Quarta foto */
+.card-equipe:nth-child(4) .foto-equipe img {
+    object-position: center 25%;
+}
+
+/* Quinta foto */
+.card-equipe:nth-child(5) .foto-equipe img {
+    object-position: center 40%;
+}

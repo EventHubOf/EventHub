@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Event Hub | Sobre Nós</title>
+
+    <!-- Importa a fonte utilizada no site -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS do Leaflet para renderizar o mapa e os controles corretamente -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+
+    <!-- Conecta o arquivo CSS à página -->
+    <link rel="stylesheet" href="../../css/institucional/sobre_nos.css">
+    <link rel="stylesheet" href="../../css/responsivo.css">
+    <link rel="stylesheet" href="../../css/cabecalho.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+   <!-- Cabeçalho principal do site -->
+<header class="cabecalho">
+
+        <div class="container cabecalho-conteudo">
+
+            <!-- Logo do EventHub -->
+            <a href="../../index.html" class="marca">
+                <img src="../../imagens/Tipografia-logo-1-com-ingresso-grudado.png" alt="Logo Event Hub">
+            </a>
+
+            <!-- Menu de navegação -->
+            <nav class="menu">
+                <a href="../../index.html">Início</a>
+                <a href="../../paginas/institucional/sobre_nos.html">Quem somos</a>
+                <a href="../../paginas/institucional/contato.html">Contato</a>
+            </nav>
+
+            <!-- Botões de acesso -->
+            <div class="botoes-menu">
+
+                <!-- Botão para visualizar os eventos -->
+                <a href="../../paginas/eventos/dashboard.html" class="botao-eventos">
+                    Ver eventos
+                </a>
+
+                <!-- Botão para entrar na conta -->
+                <a href="../../paginas/login/login.html" class="botao-entrar" id="header-login">
+                    Entrar
+                </a>
+
+                <!-- Botão para realizar o cadastro -->
+                <a href="../../paginas/cadastro/cadastro.html" class="botao-cadastrar" id="header-register">
+                    Cadastrar
+                </a>
+
+                <a href="../../index.html" class="botao-eventos" id="header-logout" hidden>Sair</a>
+            </div>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- Seção inicial de apresentação -->
+        <section class="inicio">
+            <div class="container inicio-conteudo">
+
+                <div class="inicio-texto">
+                    <span class="etiqueta">✨ Descubra novas experiências</span>
+
+                    <h1>
+                        Mais que ingressos,
+                        <span>criamos experiências inesquecíveis.</span>
+                    </h1>
+
+                    <p>
+                        O Event Hub conecta pessoas a eventos e experiências especiais.
+                        Queremos tornar a busca, a compra de ingressos e o acesso aos
+                        eventos mais simples e seguros.
+                    </p>
+
+                    <div class="inicio-botoes">
+                        <a href="../../paginas/institucional/sobre_nos.html" class="botao-principal">Conheça o Event Hub</a>
+                        <a href="#valores" class="botao-secundario">Saiba mais →</a>
+                    </div>
+
+                    <div class="inicio-detalhe">
+                        <span class="detalhe-icone">♡</span>
+                        <p>Conectando pessoas a experiências.</p>
+                    </div>
+                </div>
+
+                <!-- Imagem de destaque: substitua pelo arquivo baixado -->
+                <div class="inicio-imagem">
+                    <img
+                        src="../../imagens/musical.jpg"
+                        alt="musical"
+                    >
+
+                    <div class="imagem-legenda">
+                        <span>🎵</span>
+
+                        <div>
+                            <strong>Viva cada momento</strong>
+                            <p>Encontre experiências únicas.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Seção sobre a empresa -->
+        <section class="sobre secao" id="sobre">
+            <div class="container sobre-conteudo">
+
+                <!-- Imagem sobre os eventos -->
+                <div class="sobre-imagem">
+                    <img
+                        src="../../imagens/multidão.jpg"
+                        alt="Pessoas participando de um evento"
+                    >
+                </div>
+
+                <div class="sobre-texto">
+                    <span class="etiqueta">💙 Conheça nossa história</span>
+
+                    <h2>Quem <span>somos</span></h2>
+
+                    <p>
+                        O Event Hub é uma plataforma criada para aproximar pessoas
+                        de experiências incríveis. Nosso objetivo é facilitar a
+                        divulgação de eventos e tornar a compra de ingressos mais
+                        prática para os participantes.
+                    </p>
+
+                    <p>
+                        Com recursos como organização de ingressos por lotes,
+                        geração de QR Code e validação de entrada, buscamos oferecer
+                        mais praticidade e segurança durante o processo.
+                    </p>
+
+                    <a href="../../paginas/institucional/contato.html" class="botao-principal">Entre em contato</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Seção de missão, visão e valores -->
+        <section class="valores secao" id="valores">
+            <div class="container">
+
+                <div class="titulo-secao">
+                    <span class="etiqueta">✨ O que nos inspira</span>
+                    <h2>Missão, visão e <span>valores</span></h2>
+                    <p>Os princípios que orientam o nosso trabalho.</p>
+                </div>
+
+                <div class="valores-lista">
+
+                    <!-- Card da missão -->
+                    <article class="card-valor">
+                        <div class="valor-icone">🎯</div>
+                        <h3>Missão</h3>
+                        <p>
+                            Facilitar a divulgação, a compra e o acesso a eventos,
+                            conectando organizadores e participantes em uma única plataforma.
+                        </p>
+                    </article>
+
+                    <!-- Card da visão -->
+                    <article class="card-valor">
+                        <div class="valor-icone">🌟</div>
+                        <h3>Visão</h3>
+                        <p>
+                            Tornar o Event Hub uma plataforma reconhecida pela praticidade,
+                            pela organização e pela segurança na gestão de ingressos.
+                        </p>
+                    </article>
+
+                    <!-- Card dos valores -->
+                    <article class="card-valor">
+                        <div class="valor-icone">💙</div>
+                        <h3>Valores</h3>
+                        <p>
+                            Valorizamos a confiança, a inovação, a responsabilidade,
+                            a acessibilidade e a boa experiência dos participantes.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção da equipe com seis espaços para fotos -->
+        <section class="equipe secao" id="equipe">
+            <div class="container">
+
+                <div class="titulo-secao">
+                    <span class="etiqueta">👥 Quem faz acontecer</span>
+                    <h2>Nossa <span>equipe</span></h2>
+                    <p>Conheça as pessoas que fazem parte do Event Hub.</p>
+                </div>
+
+                <div class="equipe-lista">
+
+                    <!-- Integrante 1: troque a imagem e o nome -->
+                    <article class="card-equipe">
+                        <div class="foto-equipe">
+                            <img src="../../imagens/Jhennyfer_Vitoria.jpg" alt="Foto do primeiro integrante">
+                        </div>
+                        <h3>Jhennyfer Vitoria</h3>
+                        <p>Back-end</p>
+                    </article>
+
+                    <!-- Integrante 2: troque a imagem e o nome -->
+                    <article class="card-equipe">
+                        <div class="foto-equipe">
+                            <img src="../../imagens/Arthur_de_Gois.png" alt="Foto do segundo integrante">
+                        </div>
+                        <h3>Arthur de Gois</h3>
+                        <p>Back-end e Front-end</p>
+                    </article>
+
+                    <!-- Integrante 3: troque a imagem e o nome -->
+                    <article class="card-equipe">
+                        <div class="foto-equipe">
+                            <img src="../../imagens/Derik_Edson.jpeg" alt="Foto do terceiro integrante">
+                        </div>
+                        <h3>Deryk Edson</h3>
+                        <p>Front-end e Wiframe</p>
+                    </article>
+
+                    <!-- Integrante 4: troque a imagem e o nome -->
+                    <article class="card-equipe">
+                        <div class="foto-equipe">
+                            <img src="../../imagens/Igor_Oliveira.jpeg" alt="Foto do quarto integrante">
+                        </div>
+                        <h3>Igor Oliveira</h3>
+                        <p>Back-end e Front-end</p>
+                    </article>
+
+                    <!-- Integrante 5: troque a imagem e o nome -->
+                    <article class="card-equipe">
+                        <div class="foto-equipe">
+                            <img src="../../imagens/Maria_Vitoria.png" alt="Foto do quinto integrante">
+                        </div>
+                        <h3>Maria Vitória</h3>
+                        <p>Front-end</p>
+                    </article>
+
+                    <!-- Integrante 6: troque a imagem e o nome -->
+                    <article class="card-equipe">
+                        <div class="foto-equipe">
+                            <img src="../../imagens/Murilo_Gaioski.png" alt="Foto do sexto integrante">
+                        </div>
+                        <h3>Murilo Gaioski</h3>
+                        <p>Documentação</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Espaço reservado para a geolocalização -->
+        <section class="localizacao secao" id="localizacao">
+            <div class="container">
+
+                <div class="titulo-secao">
+                    <span class="etiqueta">📍 Onde estamos</span>
+                    <h2>Nossa <span>localização</span></h2>
+                    <p>Confira nossa localização.</p>
+                </div>
+
+                <!-- Área onde o mapa e os avisos de geolocalização são exibidos -->
+                <div class="mapa-reservado" style="display: block !important; width: 100% !important;">
+                    <div id="map-geolocalizacao" style="display: block !important; width: 100% !important; height: 420px !important; border-radius: 12px; position: relative; z-index: 1;"></div>
+
+                    <p id="geo-mapa-aviso" hidden>O serviço de imagens do mapa está indisponível.</p>
+                    <!-- Mapa alternativo exibido apenas se a camada de ruas falhar. -->
+                    <iframe id="geo-mapa-alternativo" title="Mapa da localização da Etec" hidden
+                        style="width: 100%; height: 420px; border: 0; border-radius: 12px;"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <a id="geo-mapa-link" href="https://www.google.com/maps/search/?api=1&amp;query=-24.0324491,-46.5066136" target="_blank" rel="noopener noreferrer">Abrir localização no mapa externo</a>
+                    <div id="geo-status" class="status-geo" role="status" aria-live="polite" style="display: block !important; width: 100% !important; margin-top: 14px; text-align: center;">
+                        <span id="geo-status-text">Obtendo localização...</span>
+                    </div>
+
+                    <button type="button" id="geo-tentar" style="padding: 10px 16px; border: 1px solid #3478f6; border-radius: 10px; background: white; color: #3478f6; cursor: pointer;">Tentar localização novamente</button>
+                    <div id="geo-distancia" class="geo-distancia" hidden style="width: 100% !important; margin-top: 8px; text-align: center;">
+                        <p id="geo-distancia-text"></p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Seção de contato -->
+        <section class="contato secao" id="contato">
+            <div class="container contato-conteudo">
+
+                <div class="contato-texto">
+                    <span class="etiqueta">💌 Vamos conversar?</span>
+
+                    <h2>Entre em contato <span>conosco!</span></h2>
+
+                    <p>
+                        Tem alguma dúvida ou sugestão? Queremos conhecer sua opinião
+                        e ajudar você a aproveitar melhor o Event Hub.
+                    </p>
+                </div>
+
+                <a href="contato.html" class="botao-principal">
+                    Fale conosco →
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé da página -->
+    <footer class="rodape">
+        <div class="container rodape-conteudo">
+
+            <a href="#inicio" class="marca marca-rodape">
+                <img src="../../imagens/Tipografia-logo-1-com-ingresso-grudado.png" alt="Logo Event Hub">
+            </a>
+
+            <p>Conectando pessoas a experiências inesquecíveis.</p>
+
+            <p class="copyright">
+                © 2026 Event Hub. Todos os direitos reservados.
+            </p>
+
+        </div>
+    </footer>
+
+    <!-- Biblioteca Leaflet (deve vir antes do script de geolocalização) -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+
+    <!-- Script de geolocalização da página -->
+    <script src="../../js/institucional/geolocalizacao.js?v=20261125-4"></script>
+    <script src="../../js/funcoes/sincronizar_json.js"></script>
+    <script src="../../js/funcoes/autenticacao.js"></script>
+    <script src="../../js/funcoes/cabecalho.js"></script>
+</body>
+</html>

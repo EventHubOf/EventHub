@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Eventos - Event Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/empresa/dashboard_empresa.css">
+    <link rel="stylesheet" href="../../css/responsivo.css">
+    <link rel="stylesheet" href="../../css/cabecalho.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="cabecalho">
+
+        <div class="container cabecalho-conteudo">
+
+            <!-- Logo do EventHub -->
+            <a href="../../index.html" class="marca">
+                <img src="../../imagens/Tipografia-logo-1-com-ingresso-grudado.png" alt="Logo Event Hub">
+            </a>
+
+            <!-- Menu de navegação -->
+            <nav class="menu">
+                <a href="../../index.html">Início</a>
+                <a href="../../paginas/institucional/sobre_nos.html">Quem somos</a>
+                <a href="../../paginas/institucional/contato.html">Contato</a>
+            </nav>
+
+            <!-- Botões de acesso -->
+            <div class="botoes-menu">
+
+                <!-- Botão para visualizar os eventos -->
+                <a href="../../paginas/eventos/dashboard.html" class="botao-eventos">
+                    Ver eventos
+                </a>
+
+                <!-- Botão para entrar na conta -->
+                <a href="../../paginas/login/login.html" class="botao-entrar" id="header-login">
+                    Entrar
+                </a>
+
+                <!-- Botão para realizar o cadastro -->
+                <a href="../../paginas/cadastro/cadastro.html" class="botao-cadastrar" id="header-register">
+                    Cadastrar
+                </a>
+
+                <a href="../../index.html" class="botao-eventos" id="header-logout" hidden>Sair</a>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main class="container-dashboard">
+        <section class="boas-vindas boas-vindas-linha">
+            <div>
+                <h1>Meus eventos</h1>
+                <p id="nome-empresa"></p>
+                <p>Cadastre eventos e defina os setores e preços dos ingressos. Os usuários compram direto na página do evento.</p>
+            </div>
+            <button type="button" id="abrir-modal-evento" class="btn-primario">+ Cadastrar evento</button>
+        </section>
+
+        <section id="lista-eventos-empresa" class="lista-eventos-empresa"></section>
+    </main>
+
+    <dialog id="modal-cadastro-evento" class="modal-evento">
+        <form id="form-evento" class="form-evento">
+            <div class="modal-topo">
+                <h2 id="titulo-modal-evento">Novo evento</h2>
+                <button type="button" id="fechar-modal-evento" class="modal-fechar" aria-label="Fechar">&times;</button>
+            </div>
+
+            <div class="campo">
+                <label for="evento-nome">Nome do evento</label>
+                <input type="text" id="evento-nome" name="nome" maxlength="80" required>
+            </div>
+
+            <div class="linha-dupla">
+                <div class="campo">
+                    <label for="evento-categoria">Categoria</label>
+                    <select id="evento-categoria" name="categoria" required>
+                        <option value="Música">Música</option>
+                        <option value="Festival">Festival</option>
+                        <option value="Teatro">Teatro</option>
+                        <option value="Esportes">Esportes</option>
+                        <option value="Comédia">Comédia</option>
+                        <option value="Outro">Outro</option>
+                    </select>
+                </div>
+                <div class="campo">
+                    <label for="evento-classificacao">Classificação</label>
+                    <select id="evento-classificacao" name="classificacao" required>
+                        <option value="Livre">Livre</option>
+                        <option value="10 anos">10 anos</option>
+                        <option value="12 anos">12 anos</option>
+                        <option value="14 anos">14 anos</option>
+                        <option value="16 anos">16 anos</option>
+                        <option value="18 anos">18 anos</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="linha-tripla">
+                <div class="campo">
+                    <label for="evento-data">Data</label>
+                    <input type="date" id="evento-data" name="data" required>
+                </div>
+                <div class="campo">
+                    <label for="evento-horario">Horário</label>
+                    <input type="time" id="evento-horario" name="horario" required>
+                </div>
+                <div class="campo">
+                    <label for="evento-duracao">Duração</label>
+                    <input type="text" id="evento-duracao" name="duracao" maxlength="30" placeholder="Ex.: 3 horas">
+                </div>
+            </div>
+
+            <div class="campo">
+                <label for="evento-local">Local</label>
+                <input type="text" id="evento-local" name="local" maxlength="80" placeholder="Ex.: Arena Central" required>
+            </div>
+
+            <div class="linha-dupla linha-cidade">
+                <div class="campo">
+                    <label for="evento-cidade">Cidade</label>
+                    <input type="text" id="evento-cidade" name="cidade" maxlength="60" required>
+                </div>
+                <div class="campo">
+                    <label for="evento-estado">UF</label>
+                    <select id="evento-estado" name="estado" required>
+                        <option value="" disabled selected>UF</option>
+                        <option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option>
+                        <option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option>
+                        <option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option>
+                        <option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option>
+                        <option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option>
+                        <option>SE</option><option>TO</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="campo">
+                <label for="evento-descricao">Descrição</label>
+                <textarea id="evento-descricao" name="descricao" rows="4" maxlength="600" required></textarea>
+            </div>
+
+            <div class="bloco-setores">
+                <div class="bloco-setores-topo">
+                    <h3>Ingressos (setores e preços)</h3>
+                    <button type="button" id="adicionar-setor" class="btn-secundario btn-pequeno">+ Adicionar setor</button>
+                </div>
+                <div id="lista-setores"></div>
+            </div>
+
+            <div class="modal-acoes">
+                <button type="button" id="cancelar-modal-evento" class="btn-secundario">Cancelar</button>
+                <button type="submit" id="btn-salvar-evento" class="btn-primario">Publicar evento</button>
+            </div>
+        </form>
+    </dialog>
+
+    <script src="../../js/funcoes/sincronizar_json.js"></script>
+    <script src="../../js/funcoes/autenticacao.js"></script>
+    <script src="../../js/eventos/armazenamento_eventos.js"></script>
+    <script src="../../js/eventos/evento.js"></script>
+    <script src="../../js/funcoes/cabecalho.js"></script>
+</body>
+</html>

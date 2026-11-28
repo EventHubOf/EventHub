@@ -1,0 +1,2262 @@
+[
+    {
+        "id": "evento-001",
+        "nome": "Festival Rock SP 2026 (Demo)",
+        "valor_botao": "Festival Rock SP 2026 (Demo)",
+        "categoria_principal": "Festival",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Arena Anhembi"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-11-15",
+                "data_reduzida": "15/11",
+                "data_completo": "15 de novembro de 2026",
+                "horario": "20:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. O maior festival de rock independente do estado."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Festival",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Pista VIP",
+                "preco": 150
+            },
+            {
+                "setor": "Meia-entrada",
+                "preco": 75
+            }
+        ],
+        "organizador": {
+            "empresaId": 1,
+            "nome": "Sympla (Demo)",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-002",
+        "nome": "Noite de Gala Sinfônica (Demo)",
+        "valor_botao": "Noite de Gala Sinfônica (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Teatro Municipal"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-10-30",
+                "data_reduzida": "30/10",
+                "data_completo": "30 de outubro de 2026",
+                "horario": "19:30"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Apresentação especial da Orquestra Filarmônica de São Paulo."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Plateia A",
+                "preco": 80
+            },
+            {
+                "setor": "Meia-entrada",
+                "preco": 40
+            }
+        ],
+        "organizador": {
+            "empresaId": 2,
+            "nome": "T4F Mídia (Demo)",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-003",
+        "nome": "Jazz & Blues Sessions (Demo)",
+        "valor_botao": "Jazz & Blues Sessions (Demo)",
+        "categoria_principal": "Música",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Casa de Shows JazzHall"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-11-05",
+                "data_reduzida": "05/11",
+                "data_completo": "5 de novembro de 2026",
+                "horario": "21:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Encontro imperdível com grandes nomes do jazz nacional."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Música",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Camarote Lounge",
+                "preco": 250
+            },
+            {
+                "setor": "Meia-entrada",
+                "preco": 125
+            }
+        ],
+        "organizador": {
+            "empresaId": 3,
+            "nome": "TP Eventos (Demo)",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-004",
+        "nome": "Mostra Cine Independente (Demo)",
+        "valor_botao": "Mostra Cine Independente (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Cine Lux Cultural"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-01",
+                "data_reduzida": "01/12",
+                "data_completo": "1 de dezembro de 2026",
+                "horario": "18:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Exibição de curtas-metragens premiados e debates."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Inteira",
+                "preco": 30
+            },
+            {
+                "setor": "Meia-entrada",
+                "preco": 15
+            }
+        ],
+        "organizador": {
+            "empresaId": 4,
+            "nome": "Cine Lux",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-005",
+        "nome": "Expo Tech & Inovação (Demo)",
+        "valor_botao": "Expo Tech & Inovação (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Espaço Mega Eventos"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-11-20",
+                "data_reduzida": "20/11",
+                "data_completo": "20 de novembro de 2026",
+                "horario": "09:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Feira de tecnologia, inteligência artificial e web."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Credencial Completa",
+                "preco": 120
+            },
+            {
+                "setor": "Meia-entrada",
+                "preco": 60
+            }
+        ],
+        "organizador": {
+            "empresaId": 5,
+            "nome": "Espaço Mega",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-006",
+        "nome": "Festival Sabor do Mar (Demo)",
+        "valor_botao": "Festival Sabor do Mar (Demo)",
+        "categoria_principal": "Festival",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "Santos",
+                "estado": "SP",
+                "local": "Pavilhão de Feiras Santos"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-11-12",
+                "data_reduzida": "12/11",
+                "data_completo": "12 de novembro de 2026",
+                "horario": "12:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Feira gastronômica com chefs renomados da baixada."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Festival",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Passaporte Gastronômico",
+                "preco": 60
+            },
+            {
+                "setor": "Meia-entrada",
+                "preco": 30
+            }
+        ],
+        "organizador": {
+            "empresaId": 6,
+            "nome": "Sabor Divino",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-007",
+        "nome": "Sunset Eletronic Experience (Demo)",
+        "valor_botao": "Sunset Eletronic Experience (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "Praia Grande",
+                "estado": "SP",
+                "local": "Arena Praia Grande"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-28",
+                "data_reduzida": "28/12",
+                "data_completo": "28 de dezembro de 2026",
+                "horario": "22:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Música eletrônica e DJs internacionais à beira-mar."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Backstage Open Bar",
+                "preco": 300
+            },
+            {
+                "setor": "Meia-entrada",
+                "preco": 150
+            }
+        ],
+        "organizador": {
+            "empresaId": 7,
+            "nome": "Global Eventos",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-008",
+        "nome": "Semana Acadêmica de Computação (Demo)",
+        "valor_botao": "Semana Acadêmica de Computação (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Auditório UniMetro"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-11-10",
+                "data_reduzida": "10/11",
+                "data_completo": "10 de novembro de 2026",
+                "horario": "19:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Palestras sobre programação, banco de dados e inovação."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Entrada Geral",
+                "preco": 0
+            }
+        ],
+        "organizador": {
+            "empresaId": 8,
+            "nome": "Horizonte Acadêmico",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-009",
+        "nome": "Congresso Cidades Inteligentes (Demo)",
+        "valor_botao": "Congresso Cidades Inteligentes (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "Santos",
+                "estado": "SP",
+                "local": "Câmara Municipal de Santos"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-11-25",
+                "data_reduzida": "25/11",
+                "data_completo": "25 de novembro de 2026",
+                "horario": "10:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Debates sobre urbanismo, tecnologia e sustentabilidade."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Credencial Congressista",
+                "preco": 90
+            },
+            {
+                "setor": "Meia-entrada",
+                "preco": 45
+            }
+        ],
+        "organizador": {
+            "empresaId": 9,
+            "nome": "Costa Azul Cultural",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-010",
+        "nome": "Ação Social Vozes da Rua (Demo)",
+        "valor_botao": "Ação Social Vozes da Rua (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Praça da Sé"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-06-01",
+                "data_reduzida": "01/06",
+                "data_completo": "1 de junho de 2026",
+                "horario": "14:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Shows beneficentes e arrecadação de agasalhos."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Ingresso Solidário",
+                "preco": 20
+            }
+        ],
+        "organizador": {
+            "empresaId": 10,
+            "nome": "Solidariedade Já",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-011",
+        "nome": "Noite da MPB Raiz (Demo)",
+        "valor_botao": "Noite da MPB Raiz (Demo)",
+        "categoria_principal": "Música",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Teatro Guarany"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-11-18",
+                "data_reduzida": "18/11",
+                "data_completo": "18 de novembro de 2026",
+                "horario": "20:30"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Grandes sucessos da música popular brasileira ao vivo."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Música",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Meia-Entrada",
+                "preco": 25
+            },
+            {
+                "setor": "Inteira",
+                "preco": 50
+            }
+        ],
+        "organizador": {
+            "empresaId": 11,
+            "nome": "Alpha Stage",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-012",
+        "nome": "Risadaria Stand Up Comedy (Demo)",
+        "valor_botao": "Risadaria Stand Up Comedy (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Arena Prime"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-11-22",
+                "data_reduzida": "22/11",
+                "data_completo": "22 de novembro de 2026",
+                "horario": "21:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Os humoristas mais consagrados do Brasil no mesmo palco."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Setor Premium",
+                "preco": 140
+            },
+            {
+                "setor": "Meia-entrada",
+                "preco": 70
+            }
+        ],
+        "organizador": {
+            "empresaId": 12,
+            "nome": "Beta Club",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-013",
+        "nome": "Festival Serrano de Inverno (Demo)",
+        "valor_botao": "Festival Serrano de Inverno (Demo)",
+        "categoria_principal": "Festival",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "Campos do Jordão",
+                "estado": "SP",
+                "local": "Auditório Claudio Santoro"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-07-10",
+                "data_reduzida": "10/07",
+                "data_completo": "10 de julho de 2026",
+                "horario": "17:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Música clássica e coral nas montanhas."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Festival",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Plateia Superior",
+                "preco": 90
+            },
+            {
+                "setor": "Meia-entrada",
+                "preco": 45
+            }
+        ],
+        "organizador": {
+            "empresaId": 13,
+            "nome": "Palco Aurora",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-014",
+        "nome": "Encontro Estadual de Startups (Demo)",
+        "valor_botao": "Encontro Estadual de Startups (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "Curitiba",
+                "estado": "PR",
+                "local": "Centro de Convenções Sul"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-11-28",
+                "data_reduzida": "28/11",
+                "data_completo": "28 de novembro de 2026",
+                "horario": "14:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Networking e palestras para micro e pequenas empresas."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Entrada Pista",
+                "preco": 40
+            }
+        ],
+        "organizador": {
+            "empresaId": 14,
+            "nome": "Cine Horizonte",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-015",
+        "nome": "Gamers Arena Experience (Demo)",
+        "valor_botao": "Gamers Arena Experience (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Expo Center Norte"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-05",
+                "data_reduzida": "05/12",
+                "data_completo": "5 de dezembro de 2026",
+                "horario": "10:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Campeonato de E-sports, simuladores e realidade virtual."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Passaporte 2 Dias",
+                "preco": 160
+            },
+            {
+                "setor": "Meia-entrada",
+                "preco": 80
+            }
+        ],
+        "organizador": {
+            "empresaId": 15,
+            "nome": "Expo Atlântico",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-016",
+        "nome": "Teatro Infantil: O Reino Mágico (Demo)",
+        "valor_botao": "Teatro Infantil: O Reino Mágico (Demo)",
+        "categoria_principal": "Teatro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Teatro Bradesco"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-10-12",
+                "data_reduzida": "12/10",
+                "data_completo": "12 de outubro de 2026",
+                "horario": "15:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Espetáculo lúdico e musical para toda a família."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Teatro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Setor Família",
+                "preco": 50
+            },
+            {
+                "setor": "Meia-entrada",
+                "preco": 25
+            }
+        ],
+        "organizador": {
+            "empresaId": 16,
+            "nome": "Buffet Flor de Sal",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-017",
+        "nome": "Mostra de Dança Contemporânea (Demo)",
+        "valor_botao": "Mostra de Dança Contemporânea (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Teatro Sergio Cardoso"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-02",
+                "data_reduzida": "02/12",
+                "data_completo": "2 de dezembro de 2026",
+                "horario": "20:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Companhias renomadas de balé e dança moderna."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Balcão Nobre",
+                "preco": 85
+            }
+        ],
+        "organizador": {
+            "empresaId": 17,
+            "nome": "Sigma Congressos",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-018",
+        "nome": "Prêmio Inovação Brasil (Demo)",
+        "valor_botao": "Prêmio Inovação Brasil (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Hotel Unique Convention"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-10",
+                "data_reduzida": "10/12",
+                "data_completo": "10 de dezembro de 2026",
+                "horario": "19:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Reconhecimento aos projetos de tecnologia do ano."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Mesa Executiva",
+                "preco": 350
+            }
+        ],
+        "organizador": {
+            "empresaId": 18,
+            "nome": "Vértice Acadêmico",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-019",
+        "nome": "Feira Literária da Baixada (Demo)",
+        "valor_botao": "Feira Literária da Baixada (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "Santos",
+                "estado": "SP",
+                "local": "Praça das Bandeiras"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-11-03",
+                "data_reduzida": "03/11",
+                "data_completo": "3 de novembro de 2026",
+                "horario": "10:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Lançamentos de livros, palestras e saraus."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Livro Inclusos + Entrada",
+                "preco": 45
+            }
+        ],
+        "organizador": {
+            "empresaId": 19,
+            "nome": "Maré Cultural",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-020",
+        "nome": "Corrida e Caminhada Litoral Fit (Demo)",
+        "valor_botao": "Corrida e Caminhada Litoral Fit (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "Praia Grande",
+                "estado": "SP",
+                "local": "Orla da Praia do Forte"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-11-29",
+                "data_reduzida": "29/11",
+                "data_completo": "29 de novembro de 2026",
+                "horario": "07:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Etapa de verão do circuito de corrida praiana."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Kit Atleta Completo",
+                "preco": 75
+            }
+        ],
+        "organizador": {
+            "empresaId": 20,
+            "nome": "Raízes do Sol",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-021",
+        "nome": "Noite do Pagode Retrô (Demo)",
+        "valor_botao": "Noite do Pagode Retrô (Demo)",
+        "categoria_principal": "Música",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Espaço Tropical"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-01",
+                "data_reduzida": "01/12",
+                "data_completo": "1 de dezembro de 2026",
+                "horario": "22:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Os maiores sucessos dos anos 90 e 2000."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Música",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Pista Comum",
+                "preco": 45
+            },
+            {
+                "setor": "Meia-entrada",
+                "preco": 22.5
+            }
+        ],
+        "organizador": {
+            "empresaId": 21,
+            "nome": "Vanguarda Shows",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-022",
+        "nome": "Encontro de Carros Clássicos (Demo)",
+        "valor_botao": "Encontro de Carros Clássicos (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Parque da Independência"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-02",
+                "data_reduzida": "02/12",
+                "data_completo": "2 de dezembro de 2026",
+                "horario": "09:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Exposição de veículos raros e antigos."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Expositor Veículo",
+                "preco": 100
+            }
+        ],
+        "organizador": {
+            "empresaId": 22,
+            "nome": "Choro da Enseada",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-023",
+        "nome": "Batalha de MCs da Baixada (Demo)",
+        "valor_botao": "Batalha de MCs da Baixada (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Vicente",
+                "estado": "SP",
+                "local": "Centro Cultural"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-03",
+                "data_reduzida": "03/12",
+                "data_completo": "3 de dezembro de 2026",
+                "horario": "18:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Competição de freestyle e cultura urbana."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Área Frontal",
+                "preco": 60
+            }
+        ],
+        "organizador": {
+            "empresaId": 23,
+            "nome": "Teatro Farol",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-024",
+        "nome": "Exposição de Arte Moderna (Demo)",
+        "valor_botao": "Exposição de Arte Moderna (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Pinacoteca Municipal"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-04",
+                "data_reduzida": "04/12",
+                "data_completo": "4 de dezembro de 2026",
+                "horario": "10:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Obras de artistas contemporâneos brasileiros."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Entrada Inteira",
+                "preco": 20
+            }
+        ],
+        "organizador": {
+            "empresaId": 24,
+            "nome": "Cine Maré",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-025",
+        "nome": "Semana de Design e Arquitetura (Demo)",
+        "valor_botao": "Semana de Design e Arquitetura (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "Praia Grande",
+                "estado": "SP",
+                "local": "Palácio das Artes"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-05",
+                "data_reduzida": "05/12",
+                "data_completo": "5 de dezembro de 2026",
+                "horario": "14:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Tendências de interiores e urbanismo criativo."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Credencial Profissional",
+                "preco": 110
+            }
+        ],
+        "organizador": {
+            "empresaId": 25,
+            "nome": "Pavilhão Costa Sul",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-026",
+        "nome": "Festival de Inovação Educacional (Demo)",
+        "valor_botao": "Festival de Inovação Educacional (Demo)",
+        "categoria_principal": "Festival",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Centro de Convenções Rebouças"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-06",
+                "data_reduzida": "06/12",
+                "data_completo": "6 de dezembro de 2026",
+                "horario": "09:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Tecnologias aplicadas à sala de aula."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Festival",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Passaporte Educacional",
+                "preco": 80
+            }
+        ],
+        "organizador": {
+            "empresaId": 26,
+            "nome": "Buffet Espaço Jardim",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-027",
+        "nome": "Baile de Máscaras Vintage (Demo)",
+        "valor_botao": "Baile de Máscaras Vintage (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Mansão Hasbaya"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-07",
+                "data_reduzida": "07/12",
+                "data_completo": "7 de dezembro de 2026",
+                "horario": "23:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Noite temática com pista de dança e open bar."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Convite Individual",
+                "preco": 180
+            }
+        ],
+        "organizador": {
+            "empresaId": 27,
+            "nome": "Atrium Eventos",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-028",
+        "nome": "Encontro de Chefs e Vinhos (Demo)",
+        "valor_botao": "Encontro de Chefs e Vinhos (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Espaço Gourmet Vila Olímpia"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-08",
+                "data_reduzida": "08/12",
+                "data_completo": "8 de dezembro de 2026",
+                "horario": "20:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Degustação harmonizada de pratos e rótulos selecionados."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Mesa VIP Harmonizada",
+                "preco": 400
+            }
+        ],
+        "organizador": {
+            "empresaId": 28,
+            "nome": "Conexão Universitária",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-029",
+        "nome": "Mostra de Cinema Animado (Demo)",
+        "valor_botao": "Mostra de Cinema Animado (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Cine Belas Artes"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-09",
+                "data_reduzida": "09/12",
+                "data_completo": "9 de dezembro de 2026",
+                "horario": "15:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Exibição de animações independentes e oficinas."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Sessão Comum",
+                "preco": 25
+            }
+        ],
+        "organizador": {
+            "empresaId": 29,
+            "nome": "Vila Cultural",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-030",
+        "nome": "Festival de Cerveja Artesanal (Demo)",
+        "valor_botao": "Festival de Cerveja Artesanal (Demo)",
+        "categoria_principal": "Festival",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "Santos",
+                "estado": "SP",
+                "local": "Boulevard da Praia"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-10",
+                "data_reduzida": "10/12",
+                "data_completo": "10 de dezembro de 2026",
+                "horario": "12:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Cervejarias locais, food trucks e som ao vivo."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Festival",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Caneca + 2 Chopps",
+                "preco": 50
+            }
+        ],
+        "organizador": {
+            "empresaId": 30,
+            "nome": "Ginga do Litoral",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-031",
+        "nome": "Semana da Cidadania Digital (Demo)",
+        "valor_botao": "Semana da Cidadania Digital (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Auditório Central"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-11",
+                "data_reduzida": "11/12",
+                "data_completo": "11 de dezembro de 2026",
+                "horario": "10:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Segurança na internet e proteção de dados."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Kit Participante",
+                "preco": 15
+            }
+        ],
+        "organizador": {
+            "empresaId": 31,
+            "nome": "Stage Park",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-032",
+        "nome": "Noite do Rock Progressivo (Demo)",
+        "valor_botao": "Noite do Rock Progressivo (Demo)",
+        "categoria_principal": "Música",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Inferno Club"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-12",
+                "data_reduzida": "12/12",
+                "data_completo": "12 de dezembro de 2026",
+                "horario": "21:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Bandas independentes do cenário underground."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Música",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Pista Underground",
+                "preco": 40
+            },
+            {
+                "setor": "Meia-entrada",
+                "preco": 20
+            }
+        ],
+        "organizador": {
+            "empresaId": 32,
+            "nome": "Bons Tempos",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-033",
+        "nome": "Encontro de Empreendedorismo Feminino (Demo)",
+        "valor_botao": "Encontro de Empreendedorismo Feminino (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "Rio de Janeiro",
+                "estado": "RJ",
+                "local": "Centro de Convenções"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-13",
+                "data_reduzida": "13/12",
+                "data_completo": "13 de dezembro de 2026",
+                "horario": "14:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Palestras inspiradoras e networking de negócios."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Masterclass VIP",
+                "preco": 220
+            }
+        ],
+        "organizador": {
+            "empresaId": 33,
+            "nome": "Bossa House",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-034",
+        "nome": "Festival de Orquestras de Viola (Demo)",
+        "valor_botao": "Festival de Orquestras de Viola (Demo)",
+        "categoria_principal": "Festival",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Teatro Paulo Autran"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-14",
+                "data_reduzida": "14/12",
+                "data_completo": "14 de dezembro de 2026",
+                "horario": "19:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Raízes da música caipira tradicional."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Festival",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Setor Cadeiras",
+                "preco": 60
+            }
+        ],
+        "organizador": {
+            "empresaId": 34,
+            "nome": "Palco das Ondas",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-035",
+        "nome": "Campeonato Estadual de Judô (Demo)",
+        "valor_botao": "Campeonato Estadual de Judô (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "Belo Horizonte",
+                "estado": "MG",
+                "local": "Centro Cultural"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-15",
+                "data_reduzida": "15/12",
+                "data_completo": "15 de dezembro de 2026",
+                "horario": "08:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Atletas de várias categorias em disputa."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Credencial Atleta",
+                "preco": 30
+            }
+        ],
+        "organizador": {
+            "empresaId": 35,
+            "nome": "Cine Estação",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-036",
+        "nome": "Mostra Fotográfica Olhares do Brasil (Demo)",
+        "valor_botao": "Mostra Fotográfica Olhares do Brasil (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "Rio de Janeiro",
+                "estado": "RJ",
+                "local": "Espaço de Eventos"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-16",
+                "data_reduzida": "16/12",
+                "data_completo": "16 de dezembro de 2026",
+                "horario": "10:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Registros premiados de fotógrafos nacionais."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Passaporte Galeria",
+                "preco": 35
+            }
+        ],
+        "organizador": {
+            "empresaId": 36,
+            "nome": "Espaço Brisa",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-037",
+        "nome": "Festival de Corais Natalinos (Demo)",
+        "valor_botao": "Festival de Corais Natalinos (Demo)",
+        "categoria_principal": "Festival",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Catedral Metropolitana"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-17",
+                "data_reduzida": "17/12",
+                "data_completo": "17 de dezembro de 2026",
+                "horario": "20:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Apresentações emocionantes de fim de ano."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Festival",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Coro Principal",
+                "preco": 40
+            }
+        ],
+        "organizador": {
+            "empresaId": 37,
+            "nome": "Solar dos Nobres",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-038",
+        "nome": "Encontro de Desenvolvedores Web (Demo)",
+        "valor_botao": "Encontro de Desenvolvedores Web (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "Curitiba",
+                "estado": "PR",
+                "local": "Centro de Eventos"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-18",
+                "data_reduzida": "18/12",
+                "data_completo": "18 de dezembro de 2026",
+                "horario": "09:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Palestras sobre fullstack, front-end e UX."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Fullpass Dev",
+                "preco": 150
+            }
+        ],
+        "organizador": {
+            "empresaId": 38,
+            "nome": "Summit Conecta",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-039",
+        "nome": "Feira de Adoção e Pet Show (Demo)",
+        "valor_botao": "Feira de Adoção e Pet Show (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "Belo Horizonte",
+                "estado": "MG",
+                "local": "Espaço Cultural"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-19",
+                "data_reduzida": "19/12",
+                "data_completo": "19 de dezembro de 2026",
+                "horario": "10:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Feira de pets, produtos e cuidados animais."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Entrada Pet Friendly",
+                "preco": 10
+            }
+        ],
+        "organizador": {
+            "empresaId": 39,
+            "nome": "Núcleo Saber",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-040",
+        "nome": "Noite do Blues Acústico (Demo)",
+        "valor_botao": "Noite do Blues Acústico (Demo)",
+        "categoria_principal": "Música",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Bourbon Street Music Club"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-20",
+                "data_reduzida": "20/12",
+                "data_completo": "20 de dezembro de 2026",
+                "horario": "21:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Guitarras, gaitas e muita emoção."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Música",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Mesa Reservada",
+                "preco": 120
+            }
+        ],
+        "organizador": {
+            "empresaId": 40,
+            "nome": "Circuito Serra Mar",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-041",
+        "nome": "Festival de Teatro de Rua (Demo)",
+        "valor_botao": "Festival de Teatro de Rua (Demo)",
+        "categoria_principal": "Festival",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Largo da Batata"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-21",
+                "data_reduzida": "21/12",
+                "data_completo": "21 de dezembro de 2026",
+                "horario": "16:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Atores e companhias em praça pública."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Festival",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Contribuição Livre",
+                "preco": 15
+            }
+        ],
+        "organizador": {
+            "empresaId": 1,
+            "nome": "Sympla (Demo)",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-042",
+        "nome": "Congresso de Medicina Esportiva (Demo)",
+        "valor_botao": "Congresso de Medicina Esportiva (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "Rio de Janeiro",
+                "estado": "RJ",
+                "local": "Centro de Convenções"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-22",
+                "data_reduzida": "22/12",
+                "data_completo": "22 de dezembro de 2026",
+                "horario": "08:30"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Ciência e performance de atletas de alto rendimento."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Passaporte Científico",
+                "preco": 200
+            }
+        ],
+        "organizador": {
+            "empresaId": 4,
+            "nome": "Cine Lux",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-043",
+        "nome": "Baile Beneficente de Fim de Ano (Demo)",
+        "valor_botao": "Baile Beneficente de Fim de Ano (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Buffet Giardini"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-23",
+                "data_reduzida": "23/12",
+                "data_completo": "23 de dezembro de 2026",
+                "horario": "20:30"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Jantar de gala com leilão beneficente."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Jantar de Gala",
+                "preco": 500
+            }
+        ],
+        "organizador": {
+            "empresaId": 7,
+            "nome": "Global Eventos",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-044",
+        "nome": "Festival de Reggae na Praça (Demo)",
+        "valor_botao": "Festival de Reggae na Praça (Demo)",
+        "categoria_principal": "Festival",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Praça Horácio Lafer"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-24",
+                "data_reduzida": "24/12",
+                "data_completo": "24 de dezembro de 2026",
+                "horario": "15:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Bandas de reggae roots e conscientização."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Festival",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Pista Roots",
+                "preco": 35
+            }
+        ],
+        "organizador": {
+            "empresaId": 10,
+            "nome": "Solidariedade Já",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-045",
+        "nome": "Mostra de Curtas Universitários (Demo)",
+        "valor_botao": "Mostra de Curtas Universitários (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Cinemateca Brasileira"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-25",
+                "data_reduzida": "25/12",
+                "data_completo": "25 de dezembro de 2026",
+                "horario": "18:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Trabalhos de estudantes de cinema de todo o país."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Sessão Cineasta",
+                "preco": 25
+            }
+        ],
+        "organizador": {
+            "empresaId": 13,
+            "nome": "Palco Aurora",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-046",
+        "nome": "Encontro de Colecionadores de Vinil (Demo)",
+        "valor_botao": "Encontro de Colecionadores de Vinil (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Galeria do Rock"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-26",
+                "data_reduzida": "26/12",
+                "data_completo": "26 de dezembro de 2026",
+                "horario": "10:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Feira de troca e venda de discos raros."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Entrada Colecionador",
+                "preco": 20
+            }
+        ],
+        "organizador": {
+            "empresaId": 16,
+            "nome": "Buffet Flor de Sal",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-047",
+        "nome": "Festival de Inverno na Serra (Demo)",
+        "valor_botao": "Festival de Inverno na Serra (Demo)",
+        "categoria_principal": "Festival",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "Campos do Jordão",
+                "estado": "SP",
+                "local": "Centro de Convenções"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-27",
+                "data_reduzida": "27/12",
+                "data_completo": "27 de dezembro de 2026",
+                "horario": "19:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Música boa, fondue e clima aconchegante."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Festival",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Camarote Serra",
+                "preco": 280
+            }
+        ],
+        "organizador": {
+            "empresaId": 19,
+            "nome": "Maré Cultural",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-048",
+        "nome": "Virada Cultural Independente (Demo)",
+        "valor_botao": "Virada Cultural Independente (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Centro Histórico de São Paulo"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-28",
+                "data_reduzida": "28/12",
+                "data_completo": "28 de dezembro de 2026",
+                "horario": "12:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. 24 horas de arte, música e teatro sem parar."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Passaporte Livre Acesso",
+                "preco": 100
+            }
+        ],
+        "organizador": {
+            "empresaId": 22,
+            "nome": "Choro da Enseada",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-049",
+        "nome": "Pré-Réveillon Eletrônico (Demo)",
+        "valor_botao": "Pré-Réveillon Eletrônico (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "São Paulo",
+                "estado": "SP",
+                "local": "Club Laroc"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-30",
+                "data_reduzida": "30/12",
+                "data_completo": "30 de dezembro de 2026",
+                "horario": "22:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. Esquenta para a virada com grandes DJs."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "Área Open Bar",
+                "preco": 250
+            }
+        ],
+        "organizador": {
+            "empresaId": 25,
+            "nome": "Pavilhão Costa Sul",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    },
+    {
+        "id": "evento-050",
+        "nome": "Reveillon das Estrelas 2027 (Demo)",
+        "valor_botao": "Reveillon das Estrelas 2027 (Demo)",
+        "categoria_principal": "Outro",
+        "informacoes": {
+            "informacoes_local": {
+                "cidade": "Rio de Janeiro",
+                "estado": "RJ",
+                "local": "Espaço Terrace"
+            },
+            "informacoes_data": {
+                "data_iso": "2026-12-31",
+                "data_reduzida": "31/12",
+                "data_completo": "31 de dezembro de 2026",
+                "horario": "21:00"
+            },
+            "informacoes_gerais": {
+                "duracao": "2 horas",
+                "classificacao": "Livre",
+                "descricao": "Evento fictício para demonstração. A maior festa da virada com open bar completo."
+            }
+        },
+        "tags": {
+            "primeira_tag": "Outro",
+            "segunda_tag": "",
+            "terceira_tag": "",
+            "quarta_tag": "",
+            "quinta_tag": ""
+        },
+        "ingressos": [
+            {
+                "setor": "All Inclusive VIP",
+                "preco": 600
+            }
+        ],
+        "organizador": {
+            "empresaId": 28,
+            "nome": "Conexão Universitária",
+            "link": "",
+            "estrelas": "",
+            "avaliacoes": ""
+        }
+    }
+]

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard da Empresa - Event Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/empresa/dashboard_empresa.css">
+  
+    <link rel="stylesheet" href="../../css/responsivo.css">
+    <link rel="stylesheet" href="../../css/cabecalho.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="cabecalho">
+
+        <div class="container cabecalho-conteudo">
+
+            <!-- Logo do EventHub -->
+            <a href="../../index.html" class="marca">
+                <img src="../../imagens/Tipografia-logo-1-com-ingresso-grudado.png" alt="Logo Event Hub">
+            </a>
+
+            <!-- Menu de navegação -->
+            <nav class="menu">
+                <a href="../../index.html">Início</a>
+                <a href="../../paginas/institucional/sobre_nos.html">Quem somos</a>
+                <a href="../../paginas/institucional/contato.html">Contato</a>
+            </nav>
+
+            <!-- Botões de acesso -->
+            <div class="botoes-menu">
+
+                <!-- Botão para visualizar os eventos -->
+                <a href="../../paginas/eventos/dashboard.html" class="botao-eventos">
+                    Ver eventos
+                </a>
+
+                <!-- Botão para entrar na conta -->
+                <a href="../../paginas/login/login.html" class="botao-entrar" id="header-login">
+                    Entrar
+                </a>
+
+                <!-- Botão para realizar o cadastro -->
+                <a href="../../paginas/cadastro/cadastro.html" class="botao-cadastrar" id="header-register">
+                    Cadastrar
+                </a>
+
+                <a href="../../index.html" class="botao-eventos" id="header-logout" hidden>Sair</a>
+            </div>
+
+        </div>
+
+    </header>
+
+    <main class="container-dashboard">
+        <section class="boas-vindas">
+            <h1 id="titulo-boas-vindas">Olá!</h1>
+            <p id="subtitulo-conta">Carregando dados da sua empresa...</p>
+        </section>
+
+        <!-- Resumo das vendas -->
+        <section class="resumo-cards">
+            <article class="card-metrica">
+                <span class="rotulo">Ingressos vendidos</span>
+                <strong id="kpi-ingressos">0</strong>
+                <small id="kpi-ingressos-detalhe">&nbsp;</small>
+            </article>
+            <article class="card-metrica">
+                <span class="rotulo">Receita</span>
+                <strong id="kpi-receita">R$ 0,00</strong>
+                <small id="kpi-receita-detalhe">&nbsp;</small>
+            </article>
+            <article class="card-metrica">
+                <span class="rotulo">Compras realizadas</span>
+                <strong id="kpi-pedidos">0</strong>
+                <small>pedidos feitos pelos usuários</small>
+            </article>
+            <article class="card-metrica">
+                <span class="rotulo">Eventos ativos</span>
+                <strong id="kpi-eventos">0</strong>
+                <small id="kpi-eventos-detalhe">&nbsp;</small>
+            </article>
+        </section>
+
+        <!-- Metas e próximos eventos -->
+        <section class="grade-conteudo">
+            <article class="painel-card">
+                <h2>Metas de vendas</h2>
+
+                <div class="meta-bloco">
+                    <div class="meta-linha">
+                        <span>Ingressos vendidos</span>
+                        <strong id="meta-ingressos-texto">Defina uma meta</strong>
+                    </div>
+                    <div class="barra"><div class="barra-preenchida" id="barra-ingressos"></div></div>
+                </div>
+
+                <div class="meta-bloco">
+                    <div class="meta-linha">
+                        <span>Receita</span>
+                        <strong id="meta-receita-texto">Defina uma meta</strong>
+                    </div>
+                    <div class="barra"><div class="barra-preenchida barra-verde" id="barra-receita"></div></div>
+                </div>
+
+                <form id="form-metas" class="form-metas">
+                    <h3>Editar metas</h3>
+                    <div class="linha-dupla">
+                        <div class="campo">
+                            <label for="meta-ingressos">Meta de ingressos vendidos</label>
+                            <input type="number" id="meta-ingressos" min="0" step="1" placeholder="Ex.: 500">
+                        </div>
+                        <div class="campo">
+                            <label for="meta-receita">Meta de receita (R$)</label>
+                            <input type="number" id="meta-receita" min="0" step="0.01" placeholder="Ex.: 25000">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-primario">Salvar metas</button>
+                </form>
+            </article>
+
+            <article class="painel-card">
+                <h2>Próximos eventos</h2>
+                <ul id="lista-proximos" class="lista-proximos"></ul>
+                <a href="../../paginas/eventos/cadastro_evento.html" class="link-gerenciar">Gerenciar todos os eventos →</a>
+            </article>
+        </section>
+
+        <!-- Gráficos -->
+        <section class="grade-graficos">
+            <article class="painel-card grafico-largo">
+                <h2>Ingressos vendidos nos últimos 14 dias</h2>
+                <div id="grafico-dias" class="grafico"></div>
+            </article>
+
+            <article class="painel-card">
+                <h2>Receita por tipo de ingresso</h2>
+                <div id="grafico-setores" class="grafico grafico-donut"></div>
+            </article>
+
+            <article class="painel-card grafico-largo">
+                <h2>Ingressos vendidos por evento</h2>
+                <div id="grafico-eventos" class="grafico"></div>
+            </article>
+        </section>
+
+        <!-- Últimas vendas -->
+        <section class="painel-card">
+            <h2>Últimas vendas</h2>
+            <div class="tabela-rolagem">
+                <table class="tabela-vendas">
+                    <thead>
+                        <tr>
+                            <th>Data</th>
+                            <th>Cliente</th>
+                            <th>Evento</th>
+                            <th>Ingresso</th>
+                            <th>Total</th>
+                            <th>Código</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabela-vendas"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="../../js/funcoes/sincronizar_json.js"></script>
+    <script src="../../js/funcoes/autenticacao.js"></script>
+    <script src="../../js/eventos/armazenamento_eventos.js"></script>
+    <script src="../../js/ingressos/compras_anteriores.js"></script>
+    <script src="../../js/empresa/dashboard_empresa.js"></script>
+    <script src="../../js/funcoes/cabecalho.js"></script>
+</body>
+</html>

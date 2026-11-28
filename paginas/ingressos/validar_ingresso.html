@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validar entrada - Event Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/usuario/dashbord_usuario.css">
+    <link rel="stylesheet" href="../../css/ingressos/meus_ingressos.css">
+    <link rel="stylesheet" href="../../css/ingressos/validar_ingresso.css">
+    <link rel="stylesheet" href="../../css/eventos/imagens_eventos.css">
+    <link rel="stylesheet" href="../../css/responsivo.css">
+    <link rel="stylesheet" href="../../css/cabecalho.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="cabecalho">
+
+        <div class="container cabecalho-conteudo">
+
+            <!-- Logo do EventHub -->
+            <a href="../../index.html" class="marca">
+                <img src="../../imagens/Tipografia-logo-1-com-ingresso-grudado.png" alt="Logo Event Hub">
+            </a>
+
+            <!-- Menu de navegação -->
+            <nav class="menu">
+                <a href="../../index.html">Início</a>
+                <a href="../../paginas/institucional/sobre_nos.html">Quem somos</a>
+                <a href="../../paginas/institucional/contato.html">Contato</a>
+            </nav>
+
+            <!-- Botões de acesso -->
+            <div class="botoes-menu">
+
+                <!-- Botão para visualizar os eventos -->
+                <a href="../../paginas/eventos/dashboard.html" class="botao-eventos">
+                    Ver eventos
+                </a>
+
+                <!-- Botão para entrar na conta -->
+                <a href="../../paginas/login/login.html" class="botao-entrar" id="header-login">
+                    Entrar
+                </a>
+
+                <!-- Botão para realizar o cadastro -->
+                <a href="../../paginas/cadastro/cadastro.html" class="botao-cadastrar" id="header-register">
+                    Cadastrar
+                </a>
+
+                <a href="../../index.html" class="botao-eventos" id="header-logout" hidden>Sair</a>
+            </div>
+
+        </div>
+
+    </header>
+
+    <main class="container-dashboard">
+        <section class="boas-vindas">
+            <h1>Validar entrada</h1>
+            <p>Leia o QR Code do ingresso ou digite o código de entrada para liberar o acesso.</p>
+        </section>
+
+        <section class="validador">
+            <form id="form-validar" class="validador-form" autocomplete="off">
+                <label for="codigo-entrada">Código de entrada</label>
+                <div class="validador-linha">
+                    <input type="text" id="codigo-entrada" placeholder="EVT-2026-000001" required>
+                    <button type="submit" class="validador-botao">Validar</button>
+                </div>
+                <button type="button" id="botao-camera" class="validador-camera" hidden>Ler QR Code com a câmera</button>
+            </form>
+
+            <video id="video-camera" class="validador-video" playsinline muted hidden></video>
+            <div id="resultado-validacao" class="validador-resultado" hidden></div>
+        </section>
+    </main>
+
+    <script src="../../js/funcoes/sincronizar_json.js"></script>
+    <script src="../../js/funcoes/autenticacao.js"></script>
+    <script src="../../js/ingressos/compras_anteriores.js"></script>
+    <script src="../../js/eventos/armazenamento_eventos.js"></script>
+    <script src="../../js/ingressos/qrcode.js"></script>
+    <script src="../../js/ingressos/ingressos_qr.js"></script>
+    <script src="../../js/ingressos/validar_ingresso.js"></script>
+    <script src="../../js/funcoes/cabecalho.js"></script>
+</body>
+</html>

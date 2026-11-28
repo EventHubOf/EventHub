@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Event Hub</title>
+
+    <!-- Fonte utilizada no site -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Arquivo CSS da página inicial -->
+    <link rel="stylesheet" href="css/institucional/inicio.css">
+    <link rel="stylesheet" href="css/responsivo.css">
+    <link rel="stylesheet" href="css/cabecalho.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body id="topo">
+
+    <!-- Cabeçalho do site -->
+    <header class="cabecalho">
+
+        <div class="container cabecalho-conteudo">
+
+            <!-- Logo do EventHub -->
+            <a href="index.html" class="marca">
+                <img src="imagens/Tipografia-logo-1-com-ingresso-grudado.png" alt="Logo Event Hub">
+            </a>
+
+            <!-- Menu de navegação -->
+            <nav class="menu">
+                <a href="index.html">Início</a>
+                <a href="paginas/institucional/sobre_nos.html">Quem somos</a>
+                <a href="paginas/institucional/contato.html">Contato</a>
+            </nav>
+
+            <!-- Botões de acesso -->
+            <div class="botoes-menu">
+
+                <!-- Botão para visualizar os eventos -->
+                <a href="paginas/eventos/dashboard.html" class="botao-eventos">
+                    Ver eventos
+                </a>
+
+                <!-- Botão para entrar na conta -->
+                <a href="paginas/login/login.html" class="botao-entrar" id="header-login">
+                    Entrar
+                </a>
+
+                <!-- Botão para realizar o cadastro -->
+                <a href="paginas/cadastro/cadastro.html" class="botao-cadastrar" id="header-register">
+                    Cadastrar
+                </a>
+
+                <a href="index.html" class="botao-eventos" id="header-logout" hidden>Sair</a>
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+
+        <!-- Seção inicial -->
+        <section class="inicio" id="inicio">
+
+            <div class="container inicio-conteudo">
+
+                <!-- Textos e botões -->
+                <div class="inicio-texto">
+
+                    <span class="etiqueta">
+                        ✨ Descubra novas experiências
+                    </span>
+
+                    <h1>
+                        Seu próximo evento
+                        <span>começa aqui!</span>
+                    </h1>
+
+                    <p>
+                        Conectamos você a experiências incríveis.
+                        Descubra eventos, conheça novas pessoas e
+                        transforme momentos em boas lembranças com o Event Hub.
+                    </p>
+
+                    <!-- Botões principais -->
+                    <div class="inicio-botoes">
+
+                        <a href="paginas/institucional/sobre_nos.html" class="botao-principal">
+                            Conheça o EventHub
+                        </a>
+
+                        <a href="paginas/eventos/dashboard.html" class="botao-secundario">
+                            Ver eventos
+                        </a>
+
+                    </div>
+
+                    <!-- Texto complementar -->
+                    <div class="inicio-detalhe">
+                        <span class="detalhe-icone">♡</span>
+                        <p>Conectando pessoas a experiências.</p>
+                    </div>
+
+                </div>
+
+                <!-- Imagem de destaque -->
+                <div class="inicio-imagem">
+
+                    <img
+                        src="imagens/musica.jpg"
+                        alt="Público aproveitando um evento musical"
+                    >
+
+                    <!-- Legenda da imagem -->
+                    <div class="imagem-legenda">
+
+                        <span>🎵</span>
+
+                        <div>
+                            <strong>Viva cada momento</strong>
+                            <p>Encontre experiências únicas.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape" id="contato">
+
+        <div class="container rodape-conteudo">
+
+            <!-- Logo e descrição da empresa -->
+            <div class="rodape-marca">
+
+                <a href="#topo" class="logo-rodape" aria-label="Voltar ao início">
+                    <img src="imagens/Tipografia-logo-1-com-ingresso-grudado.png" alt="Logo Event Hub">
+                </a>
+
+                <p>Conectando pessoas a experiências incríveis.</p>
+
+            </div>
+
+            <!-- Informações de contato -->
+            <div class="rodape-contato">
+
+                <h2>Entre em contato</h2>
+
+                <p>Tem alguma dúvida ou sugestão?</p>
+
+                <a href="mailto:contato@eventhub.com">
+                    contato@eventhub.com
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Direitos autorais -->
+        <div class="rodape-final">
+            <p>&copy; 2026 Event Hub. Todos os direitos reservados.</p>
+        </div>
+
+    </footer>
+
+    <script src="js/funcoes/sincronizar_json.js"></script>
+    <script src="js/funcoes/autenticacao.js"></script>
+    <script src="js/funcoes/cabecalho.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes do Evento</title>
+    <link rel="stylesheet" href="../../css/eventos/style.css">
+    <link rel="stylesheet" href="../../css/eventos/imagens_eventos.css">
+    <link rel="stylesheet" href="../../css/ingressos/detalhes.css">
+    <link rel="stylesheet" href="../../css/ingressos/modal-compra.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/responsivo.css">
+    <link rel="stylesheet" href="../../css/cabecalho.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <header class="cabecalho">
+
+        <div class="container cabecalho-conteudo">
+
+            <!-- Logo do EventHub -->
+            <a href="../../index.html" class="marca">
+                <img src="../../imagens/Tipografia-logo-1-com-ingresso-grudado.png" alt="Logo Event Hub">
+            </a>
+
+            <!-- Menu de navegação -->
+            <nav class="menu">
+                <a href="../../index.html">Início</a>
+                <a href="../../paginas/institucional/sobre_nos.html">Quem somos</a>
+                <a href="../../paginas/institucional/contato.html">Contato</a>
+            </nav>
+
+            <!-- Botões de acesso -->
+            <div class="botoes-menu">
+
+                <!-- Botão para visualizar os eventos -->
+                <a href="../../paginas/eventos/dashboard.html" class="botao-eventos">
+                    Ver eventos
+                </a>
+
+                <!-- Botão para entrar na conta -->
+                <a href="../../paginas/login/login.html" class="botao-entrar" id="header-login">
+                    Entrar
+                </a>
+
+                <!-- Botão para realizar o cadastro -->
+                <a href="../../paginas/cadastro/cadastro.html" class="botao-cadastrar" id="header-register">
+                    Cadastrar
+                </a>
+
+                <a href="../../index.html" class="botao-eventos" id="header-logout" hidden>Sair</a>
+            </div>
+
+        </div>
+
+    </header>
+
+    <main style="background-color: #fff; width: 100%; padding: 10px; height: 100%; color: var(--botao);">
+        <div class="teste">
+            <div id="detalhe-imagem-fundo" class="foto-evento" role="img" aria-label="Fundo do Evento"></div>
+        </div>
+        
+        <main>
+            <aside class="eventos-container">
+                <section class="info_ingressos">
+                    <section class="info_conteudo">
+                        <div class="info_titulo">
+                            <p>Ingressos a partir de</p>
+                        </div>
+                        <div class="info_preco">
+                            <h1 id="detalhe-preco">R$ 0,00</h1>
+                        </div>
+                        <div class="info_botao">
+                            <button type="button" class="botao_compra" id="botao-comprar">Comprar Ingressos</button>
+                        </div>
+                    </section>
+                </section>
+                <section class="info_organizador">
+                    <section>
+                        <div style="padding: 10px;">
+                            <h1>Organizador</h1>
+                        </div>
+                        <div style="display: flex; padding: 0px 20px 0px 20px;">
+                            <img src="../../imagens/icone_empresa.png" style="border-radius: 50%; width: 100px; height: 100px;">
+                            <div style="margin-left: 30px;">
+                                <h1 id="detalhe-organizador-nome">Carregando...</h1>
+                                <div style="display: flex; font-size: 18px;">
+                                    <p id="detalhe-organizador-avaliacao"> 
+                                        ★ (0 avaliações)
+                                    </p>
+                                </div>
+                                <a id="detalhe-organizador-link" style="font-size: 25px; color: var(--primary); text-decoration: none;" href="#">ver empresa</a>
+                            </div>
+                        </div>
+                    </section>
+                </section>
+            </aside>
+            
+            <section style="width: 66%; padding: 0% 0% 0% 10%;">
+                <article alt="Titulo e data" style="height: 80px; color: var(--botao);">
+                    <div>
+                        <h1 id="detalhe-nome">Carregando...</h1>
+                    </div>
+                    <div style="display: flex; font-weight: 400; font-size: 1rem;">
+                        <span aria-hidden="true">📅</span>
+                        <p id="detalhe-data-hora" style="margin-left: 10px;"></p>
+                    </div>
+                </article>
+
+                <article id="detalhe-tags" alt="tags" style="padding: 10px 0px 20px 0px;"></article>
+
+                <article alt="descrição" style="width: 70%; height: auto; padding: 0% 0% 2% 0%;">
+                    <p id="detalhe-descricao"></p>
+                </article>
+
+                <article alt="informações" class="informacoes">
+                    <h1>Informações</h1>
+                    <div alt="conteudo com informações" class="informacoes_conteudo">
+                        <div>
+                            <span aria-hidden="true">◷</span>
+                            <p id="detalhe-duracao">Duração: -</p>
+                        </div>
+                        <div>
+                            <i class="fa-solid fa-user-check icone-classificacao" aria-hidden="true"></i>
+                            <p id="detalhe-classificacao">Classificação: -</p>
+                        </div>
+                        <div>
+                            <span aria-hidden="true">📍</span>
+                            <p id="detalhe-local"></p>
+                        </div>
+                    </div>
+                </article>
+            </section>
+        </main>
+    </main>
+
+    <script src="../../js/funcoes/sincronizar_json.js"></script>
+    <script src="../../js/eventos/armazenamento_eventos.js"></script>
+    <script src="../../js/eventos/carregar_detalhes.js"></script>
+    <script src="../../js/ingressos/compras_anteriores.js"></script>
+    <script src="../../js/ingressos/qrcode.js"></script>
+    <script src="../../js/ingressos/ingressos_qr.js"></script>
+    <script src="../../js/ingressos/compra_ingressos.js"></script>
+    <script>
+        // Abre o modal de compra com os dados do evento (lidos do localStorage, pelo id da URL)
+        document.getElementById("botao-comprar").addEventListener("click", function () {
+            const id = new URLSearchParams(window.location.search).get("id");
+            const ev = obterEventos().find(function (e) { return String(e.id) === id; });
+            if (!ev) return;
+
+            const data = ev.informacoes?.informacoes_data;
+            const local = ev.informacoes?.informacoes_local;
+            const ingressos = ev.ingressos || [];
+
+            abrirCompraModal(
+                {
+                    id: ev.id,
+                    titulo: ev.nome,
+                    data: data ? data.data_completo + " - " + data.horario : "",
+                    categoria: ev.categoria_principal || "",
+                    local: local ? local.local + " - " + local.cidade + " (" + local.estado + ")" : "",
+                    precoBase: ingressos.length ? Math.min(...ingressos.map(function (i) { return i.preco; })) : 0,
+                    ingressos: ingressos
+                },
+                {
+                    // Depois de "Concluir", leva o cliente para ver o ingresso na área dele
+                    aoConcluir: function () { window.location.href = "meus_ingressos.html"; }
+                }
+            );
+        });
+    </script>
+    <script src="../../js/funcoes/autenticacao.js"></script>
+    <script src="../../js/funcoes/cabecalho.js"></script>
+</body>
+</html>

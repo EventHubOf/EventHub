@@ -1,0 +1,930 @@
+/* Remove as margens e os espaçamentos padrões dos elementos. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Ativa a rolagem suave entre as seções. */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Define a fonte e as cores principais da página. */
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #ffffff;
+    color: #202b46;
+}
+
+/* Remove o sublinhado dos links. */
+a {
+    text-decoration: none;
+}
+
+/* Centraliza o conteúdo e limita sua largura. */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* =========================
+   CABEÇALHO
+========================= */
+
+/* Define o fundo e a sombra do cabeçalho. */
+.cabecalho {
+    width: 100%;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(32, 43, 70, 0.10);
+    position: relative;
+    z-index: 10;
+}
+
+/* Alinha a logo, os links e os botões. */
+.cabecalho-conteudo {
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+/* Mantém a logo alinhada. */
+.marca {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+/* Define o tamanho da logo do cabeçalho. */
+.marca img {
+    display: block;
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Organiza os links do menu horizontalmente. */
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-shrink: 0;
+}
+
+/* Define a aparência dos links do menu. */
+.menu a {
+    color: #514cf0;
+    font-size: 18px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: color 0.3s;
+}
+
+/* Muda a cor dos links ao passar o mouse. */
+.menu a:hover {
+    color: #3478f6;
+}
+
+/* Organiza os botões de acesso. */
+.botoes-menu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+/* Define os estilos compartilhados pelos botões do cabeçalho. */
+.botao-eventos,
+.botao-entrar,
+.botao-cadastrar {
+    display: inline-block;
+    padding: 12px 20px;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: center;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+/* Estiliza o botão Ver eventos */
+.botao-eventos {
+    color: #514cf0;
+    border-color: #514cf0;
+    background-color: #ffffff;
+}
+
+/* Muda a aparência de Ver eventos ao passar o mouse */
+.botao-eventos:hover {
+    background-color: #edf4ff;
+    color: #3478f6;
+    transform: translateY(-2px);
+}
+
+/* Estiliza o botão Entrar. */
+.botao-entrar {
+    color: #3478f6;
+    border-color: #3478f6;
+    background-color: #ffffff;
+}
+
+/* Adiciona um fundo claro ao botão Entrar. */
+.botao-entrar:hover {
+    background-color: #f1f6ff;
+}
+
+/* Estiliza o botão Cadastrar. */
+.botao-cadastrar {
+    color: #ffffff;
+    background-color: #3478f6;
+    border-color: #3478f6;
+    box-shadow: 0 5px 15px rgba(52, 120, 246, 0.18);
+}
+
+/* Adiciona um efeito ao botão Cadastrar. */
+.botao-cadastrar:hover {
+    background-color: #2264df;
+    transform: translateY(-2px);
+}
+
+/* =========================
+   APRESENTAÇÃO DO CONTATO
+========================= */
+
+/* Define o espaçamento e o fundo da apresentação. */
+.contato-inicio {
+    padding: 65px 0 75px;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            #edf4ff 0,
+            transparent 35%
+        ),
+        #ffffff;
+}
+
+/* Divide a apresentação em duas colunas. */
+.contato-inicio-conteudo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+/* Limita a largura do texto de apresentação. */
+.contato-texto {
+    max-width: 540px;
+}
+
+/* Estiliza a etiqueta acima do título. */
+.etiqueta {
+    display: inline-block;
+    padding: 10px 15px;
+    margin-bottom: 22px;
+    border: 1px solid #e0eaff;
+    border-radius: 30px;
+    background-color: #edf4ff;
+    color: #3478f6;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Define a aparência do título principal. */
+.contato-texto h1 {
+    margin-bottom: 22px;
+    color: #202b46;
+    font-size: clamp(36px, 4.2vw, 55px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -2px;
+}
+
+/* Destaca a segunda parte do título em azul. */
+.contato-texto h1 span {
+    display: block;
+    color: #3478f6;
+}
+
+/* Estiliza o texto de apresentação. */
+.contato-texto > p {
+    max-width: 480px;
+    margin-bottom: 28px;
+    color: #6d7890;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* Estiliza o botão que leva ao formulário. */
+.botao-principal {
+    display: inline-block;
+    padding: 14px 21px;
+    border-radius: 10px;
+    background-color: #3478f6;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: 0 7px 18px rgba(52, 120, 246, 0.20);
+    transition: 0.3s;
+}
+
+/* Adiciona um efeito ao botão principal. */
+.botao-principal:hover {
+    background-color: #2264df;
+    transform: translateY(-2px);
+}
+
+/* =========================
+   IMAGEM DE DESTAQUE
+========================= */
+
+/* Cria a moldura da imagem. */
+.contato-imagem {
+    position: relative;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid #e8efff;
+    border-radius: 24px;
+    background-color: #ffffff;
+    box-shadow: 0 18px 45px rgba(41, 78, 143, 0.12);
+}
+
+/* Define o tamanho e o corte da imagem. */
+.contato-imagem > img {
+    display: block;
+    width: 100%;
+    height: 330px;
+    border-radius: 17px;
+    object-fit: cover;
+}
+
+/* Posiciona a legenda sobre a imagem. */
+.imagem-legenda {
+    position: absolute;
+    right: -15px;
+    bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    max-width: calc(100% - 20px);
+    padding: 14px 18px;
+    border: 1px solid #edf0f7;
+    border-radius: 14px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 25px rgba(32, 43, 70, 0.12);
+}
+
+/* Estiliza o quadrado amarelo do símbolo. */
+.imagem-legenda > span {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    place-items: center;
+    border-radius: 11px;
+    background-color: #fff5d8;
+    color: #d99b00;
+    font-size: 20px;
+}
+
+/* Define o estilo do título da legenda. */
+.imagem-legenda strong {
+    color: #202b46;
+    font-size: 12px;
+}
+
+/* Define o estilo do texto da legenda. */
+.imagem-legenda p {
+    margin-top: 5px;
+    color: #7c879c;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+/* =========================
+   INFORMAÇÕES DE CONTATO
+========================= */
+
+/* Define o espaçamento da área de contato. */
+.contato-conteudo {
+    padding: 0 0 70px;
+    background-color: #ffffff;
+}
+
+/* Divide as informações e o formulário em duas colunas. */
+.contato-colunas {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: stretch;
+    gap: 25px;
+}
+
+/* Organiza os cartões de contato verticalmente. */
+.contato-informacoes {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Define o estilo de cada cartão de contato. */
+.cartao-contato {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 25px;
+    border: 1px solid #f0f3fb;
+    border-radius: 15px;
+    background-color: #f7f9ff;
+    transition: 0.3s;
+}
+
+/* Adiciona um efeito aos cartões quando o mouse passa por cima. */
+.cartao-contato:hover {
+    border-color: #dce7ff;
+    background-color: #f1f6ff;
+    transform: translateY(-3px);
+}
+
+/* Cria o círculo do ícone dos cartões. */
+.contato-icone {
+    display: grid;
+    width: 62px;
+    height: 62px;
+    flex-shrink: 0;
+    place-items: center;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #7064ff, #3478f6);
+    color: #ffffff;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+/* Define o título dos cartões. */
+.cartao-contato h2 {
+    margin-bottom: 8px;
+    color: #202b46;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* Define o texto dos cartões. */
+.cartao-contato p {
+    margin-bottom: 8px;
+    color: #7c879c;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* Estiliza o e-mail do cartão. */
+.cartao-contato a {
+    color: #3478f6;
+    font-size: 12px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+/* Muda a cor do e-mail ao passar o mouse. */
+.cartao-contato a:hover {
+    color: #514cf0;
+}
+
+/* =========================
+   FORMULÁRIO DE CONTATO
+========================= */
+
+/* Cria o cartão ao redor do formulário. */
+.formulario-cartao {
+    padding: 30px;
+    border: 1px solid #e5ecff;
+    border-radius: 16px;
+    background-color: #ffffff;
+    box-shadow: 0 5px 20px rgba(41, 78, 143, 0.04);
+    scroll-margin-top: 25px;
+}
+
+/* Define o título do formulário. */
+.formulario-cartao > h2 {
+    margin-bottom: 10px;
+    color: #202b46;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+/* Estiliza a descrição do formulário. */
+.formulario-descricao {
+    margin-bottom: 25px;
+    color: #7c879c;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Organiza dois campos na mesma linha. */
+.campos-linha {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+/* Organiza o título e o campo de cada informação. */
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+    min-width: 0;
+}
+
+/* Define a aparência dos títulos dos campos. */
+.campo label {
+    color: #202b46;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Estiliza os campos de texto e a lista de assuntos. */
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 13px 14px;
+    border: 1px solid #dce5fa;
+    border-radius: 9px;
+    outline: none;
+    background-color: #ffffff;
+    color: #202b46;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 12px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Define a cor dos textos de orientação. */
+.campo input::placeholder,
+.campo textarea::placeholder {
+    color: #98a2b8;
+}
+
+/* Destaca o campo selecionado. */
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    border-color: #3478f6;
+    box-shadow: 0 0 0 3px rgba(52, 120, 246, 0.10);
+}
+
+/* Permite aumentar a área da mensagem verticalmente. */
+.campo textarea {
+    min-height: 125px;
+    resize: vertical;
+    line-height: 1.7;
+}
+
+/* Define a altura mínima da lista de assuntos. */
+.campo select {
+    min-height: 45px;
+    cursor: pointer;
+}
+
+/* Estiliza o botão de envio. */
+.botao-enviar {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 9px;
+    background-color: #3478f6;
+    color: #ffffff;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(52, 120, 246, 0.15);
+    transition: 0.3s;
+}
+
+/* Adiciona um efeito ao botão de envio. */
+.botao-enviar:hover {
+    background-color: #2264df;
+    transform: translateY(-2px);
+}
+
+/* Ajusta o tamanho do símbolo do botão. */
+.botao-enviar span {
+    font-size: 17px;
+}
+
+/* =========================
+   RODAPÉ
+========================= */
+
+/* Define o fundo e a borda superior do rodapé. */
+.rodape {
+    width: 100%;
+    padding-top: 40px;
+    background-color: #ffffff;
+    border-top: 1px solid #edf0f7;
+}
+
+/* Organiza as informações do rodapé. */
+.rodape-conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 35px;
+}
+
+/* Define a largura da área da logo. */
+.rodape-marca {
+    width: 50%;
+    max-width: 400px;
+}
+
+/* Permite clicar na logo para voltar à página inicial. */
+.logo-rodape {
+    display: inline-block;
+}
+
+/* Define o tamanho da logo do rodapé. */
+.logo-rodape img {
+    display: block;
+    width: 225px;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+
+/* Estiliza a descrição abaixo da logo. */
+.rodape-marca p {
+    color: #6d7890;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Define a largura da área de contato do rodapé. */
+.rodape-contato {
+    width: 50%;
+    max-width: 350px;
+}
+
+/* Estiliza o título do contato no rodapé. */
+.rodape-contato h2 {
+    margin-bottom: 10px;
+    color: #202b46;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* Estiliza o texto de contato do rodapé. */
+.rodape-contato p {
+    margin-bottom: 8px;
+    color: #6d7890;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* Estiliza o e-mail do rodapé. */
+.rodape-contato a {
+    color: #3478f6;
+    font-size: 12px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+/* Muda a cor do e-mail ao passar o mouse. */
+.rodape-contato a:hover {
+    color: #2264df;
+}
+
+/* Define a faixa dos direitos autorais. */
+.rodape-final {
+    width: 100%;
+    padding: 18px 5%;
+    border-top: 1px solid #edf0f7;
+    text-align: center;
+}
+
+/* Estiliza o texto dos direitos autorais. */
+.rodape-final p {
+    color: #7c879c;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* =========================
+   RESPONSIVIDADE PARA TABLETS
+========================= */
+
+/* Ajusta o layout em telas de até 1050 pixels. */
+@media (max-width: 1050px) {
+
+    /* Reduz os espaços do cabeçalho. */
+    .cabecalho-conteudo {
+        gap: 15px;
+    }
+
+    /* Diminui a logo do cabeçalho. */
+    .marca img {
+        width: 150px;
+    }
+
+    /* Reduz o espaço entre os links. */
+    .menu {
+        gap: 18px;
+    }
+
+    /* Diminui o tamanho dos links. */
+    .menu a {
+        font-size: 14px;
+    }
+
+    /* Reduz o espaço entre os botões do cabeçalho. */
+    .botoes-menu {
+        gap: 8px;
+    }
+
+    /* Reduz o tamanho dos botões do cabeçalho. */
+    .botao-eventos,
+    .botao-entrar,
+    .botao-cadastrar {
+        padding: 11px 12px;
+        font-size: 12px;
+    }
+
+    /* Reduz o espaço entre as colunas. */
+    .contato-inicio-conteudo {
+        gap: 40px;
+    }
+
+    /* Reduz a altura da imagem. */
+    .contato-imagem > img {
+        height: 300px;
+    }
+
+    /* Ajusta o tamanho dos cartões de contato. */
+    .cartao-contato {
+        gap: 15px;
+        padding: 20px;
+    }
+
+    /* Reduz o tamanho dos ícones dos cartões. */
+    .contato-icone {
+        width: 52px;
+        height: 52px;
+        font-size: 23px;
+    }
+
+    /* Reduz o espaçamento interno do formulário. */
+    .formulario-cartao {
+        padding: 25px;
+    }
+}
+
+/* =========================
+   RESPONSIVIDADE PARA CELULARES
+========================= */
+
+/* Ajusta o layout em telas de até 700 pixels. */
+@media (max-width: 700px) {
+
+    /* Organiza os elementos do cabeçalho em linhas. */
+    .cabecalho-conteudo {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 18px 0;
+        gap: 18px;
+    }
+
+    /* Centraliza e redimensiona a logo. */
+    .marca img {
+        width: 155px;
+    }
+
+    /* Centraliza os links e permite que ocupem mais de uma linha. */
+    .menu {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    /* Ajusta o tamanho dos links. */
+    .menu a {
+        font-size: 14px;
+    }
+
+    /* Centraliza os botões de acesso. */
+    .botoes-menu {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    /* Mantém os botões do cabeçalho em tamanho adequado. */
+    .botao-eventos,
+    .botao-entrar,
+    .botao-cadastrar {
+        padding: 11px 14px;
+        font-size: 12px;
+    }
+
+    /* Reduz o espaçamento da apresentação. */
+    .contato-inicio {
+        padding: 45px 0 55px;
+    }
+
+    /* Coloca o texto e a imagem um abaixo do outro. */
+    .contato-inicio-conteudo {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    /* Permite que o texto ocupe toda a largura. */
+    .contato-texto {
+        max-width: 100%;
+    }
+
+    /* Ajusta o tamanho do título principal. */
+    .contato-texto h1 {
+        font-size: clamp(34px, 8vw, 43px);
+        letter-spacing: -1.5px;
+    }
+
+    /* Mantém o texto confortável para leitura. */
+    .contato-texto > p {
+        font-size: 13px;
+    }
+
+    /* Reduz a altura da imagem. */
+    .contato-imagem > img {
+        height: 300px;
+    }
+
+    /* Mantém a legenda dentro da imagem. */
+    .imagem-legenda {
+        right: 10px;
+        bottom: 18px;
+    }
+
+    /* Empilha as informações e o formulário. */
+    .contato-colunas {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    /* Ajusta o espaçamento da área de contato. */
+    .contato-conteudo {
+        padding-bottom: 50px;
+    }
+
+    /* Mantém os cartões de contato alinhados. */
+    .cartao-contato {
+        padding: 22px;
+    }
+
+    /* Ajusta o espaço interno do formulário. */
+    .formulario-cartao {
+        padding: 24px 20px;
+    }
+
+    /* Reduz o título do formulário. */
+    .formulario-cartao > h2 {
+        font-size: 22px;
+    }
+
+    /* Coloca o nome e o e-mail em linhas separadas. */
+    .campos-linha {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    /* Empilha a logo e o contato no rodapé. */
+    .rodape-conteudo {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+
+    /* Permite que as áreas do rodapé ocupem toda a largura. */
+    .rodape-marca,
+    .rodape-contato {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* Reduz o tamanho da logo no rodapé. */
+    .logo-rodape img {
+        width: 190px;
+    }
+}
+
+/* =========================
+   RESPONSIVIDADE PARA CELULARES PEQUENOS
+========================= */
+
+/* Aplica ajustes extras em telas de até 400 pixels. */
+@media (max-width: 400px) {
+
+    /* Aumenta um pouco a largura ocupada pelo conteúdo. */
+    .container {
+        width: 92%;
+    }
+
+    /* Reduz o espaço entre os links. */
+    .menu {
+        gap: 12px;
+    }
+
+    /* Diminui o tamanho dos links. */
+    .menu a {
+        font-size: 13px;
+    }
+
+    /* Reduz o tamanho interno dos botões do cabeçalho. */
+    .botao-eventos,
+    .botao-entrar,
+    .botao-cadastrar {
+        padding: 10px 11px;
+        font-size: 11px;
+    }
+
+    /* Reduz o título da apresentação. */
+    .contato-texto h1 {
+        font-size: 32px;
+    }
+
+    /* Ajusta o tamanho da imagem. */
+    .contato-imagem > img {
+        height: 250px;
+    }
+
+    /* Reduz o espaçamento interno da legenda. */
+    .imagem-legenda {
+        right: 8px;
+        bottom: 12px;
+        gap: 8px;
+        padding: 10px 12px;
+    }
+
+    /* Diminui o quadrado amarelo do símbolo. */
+    .imagem-legenda > span {
+        width: 36px;
+        height: 36px;
+        font-size: 18px;
+    }
+
+    /* Reduz o tamanho do texto dos cartões. */
+    .cartao-contato {
+        gap: 13px;
+        padding: 17px;
+    }
+
+    /* Diminui os ícones dos cartões. */
+    .contato-icone {
+        width: 45px;
+        height: 45px;
+        font-size: 21px;
+    }
+
+    /* Reduz o título dos cartões. */
+    .cartao-contato h2 {
+        font-size: 14px;
+    }
+
+    /* Ajusta o tamanho dos textos dos cartões. */
+    .cartao-contato p,
+    .cartao-contato a {
+        font-size: 11px;
+    }
+
+    /* Reduz o espaçamento interno do formulário. */
+    .formulario-cartao {
+        padding: 20px 15px;
+    }
+
+    /* Ajusta o título do formulário. */
+    .formulario-cartao > h2 {
+        font-size: 20px;
+    }
+
+    /* Ajusta os campos para telas estreitas. */
+    .campo input,
+    .campo select,
+    .campo textarea {
+        padding: 12px;
+        font-size: 12px;
+    }
+
+    /* Ajusta o tamanho do texto dos direitos autorais. */
+    .rodape-final p {
+        font-size: 11px;
+    }
+}

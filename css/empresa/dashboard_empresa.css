@@ -1,0 +1,94 @@
+/* Dashboard da empresa e página de eventos da empresa (reaproveita o visual do dashboard do usuário) */
+@import url("../../css/usuario/dashbord_usuario.css");
+
+/* ---------- Metas ---------- */
+.meta-bloco { margin-bottom: 1.2rem; }
+.meta-linha { display: flex; justify-content: space-between; gap: 1rem; font-size: 0.92rem; margin-bottom: 0.4rem; }
+.meta-linha strong { color: var(--indigo-escuro); text-align: right; }
+.barra { height: 14px; background: #e8eaf6; border-radius: 999px; overflow: hidden; }
+.barra-preenchida { height: 100%; width: 0; background: linear-gradient(90deg, var(--primary), #7c7fff); border-radius: 999px; transition: width .6s ease; }
+.barra-verde { background: linear-gradient(90deg, #16a34a, #4ade80); }
+.form-metas { border-top: 1px solid var(--border); margin-top: 1.4rem; padding-top: 0.2rem; }
+
+/* ---------- Próximos eventos ---------- */
+.lista-proximos { list-style: none; display: flex; flex-direction: column; gap: 0.7rem; }
+.lista-proximos li {
+    display: flex; align-items: center; gap: 0.9rem;
+    padding: 0.7rem; border: 1px solid var(--border); border-radius: 12px;
+}
+.proximo-data {
+    min-width: 54px; text-align: center; background: #eef0ff; color: var(--primary);
+    border-radius: 10px; padding: 0.35rem 0.3rem; line-height: 1.1;
+}
+.proximo-data strong { display: block; font-family: 'Poppins', sans-serif; font-size: 1.25rem; }
+.proximo-data span { font-size: 0.7rem; text-transform: uppercase; font-weight: 600; }
+.proximo-info { flex: 1; min-width: 0; }
+.proximo-info h4 { font-family: 'Poppins', sans-serif; font-size: 0.95rem; color: var(--indigo-escuro); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.proximo-info p { font-size: 0.8rem; color: var(--texto-sub); }
+.selo { font-size: 0.72rem; font-weight: 700; padding: 0.25rem 0.55rem; border-radius: 999px; background: #dcfce7; color: #15803d; white-space: nowrap; }
+.link-gerenciar { display: inline-block; margin-top: 1rem; font-weight: 600; color: var(--primary); text-decoration: none; }
+.link-gerenciar:hover { text-decoration: underline; }
+.vazio { color: var(--texto-sub); font-size: 0.92rem; padding: 0.6rem 0; }
+
+/* ---------- Gráficos ---------- */
+.grade-graficos { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; }
+.grafico-largo:first-child { grid-column: 1 / -1; }
+.grafico svg { width: 100%; height: auto; display: block; overflow: visible; }
+.grafico .grade { stroke: #e5e7eb; stroke-width: 1; }
+.grafico .eixo-texto { font-size: 11px; fill: #6b7280; font-family: 'Inter', sans-serif; }
+.grafico .valor-texto { font-size: 11px; fill: #2c1e6b; font-weight: 700; font-family: 'Inter', sans-serif; }
+.grafico .barra-svg { fill: var(--primary); }
+.grafico .barra-svg:hover { fill: #2e1f8c; }
+.grafico .barra-hoje { fill: #16a34a; }
+.grafico-legenda { margin-top: 0.8rem; font-size: 0.8rem; color: var(--texto-sub); }
+
+.grafico-donut { display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; }
+.grafico-donut svg { width: 170px; flex: 0 0 170px; }
+.legenda { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; flex: 1; min-width: 150px; font-size: 0.85rem; }
+.legenda li { display: flex; align-items: center; gap: 0.5rem; }
+.legenda i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; flex: none; }
+.legenda span { flex: 1; }
+.legenda strong { color: var(--indigo-escuro); }
+
+/* ---------- Tabela de vendas ---------- */
+.tabela-rolagem { overflow-x: auto; }
+.tabela-vendas { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+.tabela-vendas th { text-align: left; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--texto-sub); padding: 0.6rem 0.7rem; border-bottom: 2px solid var(--border); }
+.tabela-vendas td { padding: 0.7rem; border-bottom: 1px solid var(--border); white-space: nowrap; }
+.tabela-vendas td.codigo { font-family: monospace; color: var(--primary); }
+
+/* ---------- Página de eventos da empresa ---------- */
+.lista-eventos-empresa { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.2rem; }
+.evento-publicado {
+    background: var(--white); border-radius: 16px; padding: 1.2rem;
+    box-shadow: 0 4px 16px rgba(44, 30, 107, 0.08);
+    display: flex; flex-direction: column; gap: 0.4rem; border-top: 5px solid var(--primary);
+}
+.evento-publicado h3 { font-family: 'Poppins', sans-serif; color: var(--indigo-escuro); font-size: 1.05rem; }
+.evento-publicado p { color: var(--texto-sub); font-size: 0.88rem; }
+.remover-evento, .remover-setor {
+    align-self: flex-start; margin-top: 0.6rem;
+    background: #fee2e2; color: #b91c1c; border: none; border-radius: 8px;
+    padding: 0.45rem 0.8rem; font-weight: 600; font-size: 0.8rem; cursor: pointer;
+}
+.remover-evento:hover, .remover-setor:hover { background: #fecaca; }
+
+.modal-evento { border: none; border-radius: 20px; padding: 0; width: min(680px, 94vw); max-height: 92vh; margin: auto; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35); }
+.modal-evento::backdrop { background: rgba(17, 12, 46, 0.6); }
+.form-evento { padding: 1.5rem; max-height: 92vh; overflow-y: auto; }
+.modal-topo { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
+.modal-topo h2 { font-family: 'Poppins', sans-serif; color: var(--indigo-escuro); }
+.modal-fechar { background: #f3f4f6; border: none; width: 36px; height: 36px; border-radius: 50%; font-size: 1.3rem; cursor: pointer; }
+.bloco-setores { background: #f5f6fb; border-radius: 14px; padding: 1rem; margin-bottom: 1rem; }
+.bloco-setores-topo { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.8rem; gap: 0.6rem; }
+.bloco-setores-topo h3 { font-family: 'Poppins', sans-serif; font-size: 0.98rem; color: var(--indigo-escuro); }
+.setor-linha { display: grid; grid-template-columns: 1.4fr 1fr auto; gap: 0.7rem; align-items: end; margin-bottom: 0.7rem; }
+.setor-linha label { display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.82rem; font-weight: 600; color: #374151; }
+.setor-linha input { padding: 0.65rem 0.8rem; border: 1px solid #d1d5db; border-radius: 10px; font-size: 0.93rem; font-family: inherit; font-weight: 400; }
+.setor-linha .remover-setor { margin: 0 0 0.1rem; }
+.modal-acoes { display: flex; justify-content: flex-end; gap: 0.7rem; }
+
+@media (max-width: 860px) {
+    .grade-graficos { grid-template-columns: 1fr; }
+    .setor-linha { grid-template-columns: 1fr; }
+}

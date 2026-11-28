@@ -1,0 +1,295 @@
+
+/* =========================================
+   BANNER DE PESQUISA
+========================================= */
+
+.Pesquisa {
+    width: 100%;
+}
+
+.Pesquisa .lado-visual {
+    position: relative;
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+    padding: 3rem 5vw;
+    overflow: hidden;
+    background: linear-gradient(110deg, #8eafe8, #7398dc);
+}
+
+.Pesquisa .foto-fundo {
+    position: absolute;
+    inset: 0;
+    background: url("../../imagens/Background_index_original.png")
+        center / cover no-repeat;
+    opacity: 1;
+    mix-blend-mode: normal;
+}
+
+
+.pesquisa-conteudo {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 640px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.tagline-imagem {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 2.5rem;
+    line-height: 1.3;
+    color: #202b46;
+    text-shadow: 0 2px 8px rgba(32, 43, 70, 0.08);
+}
+
+.navbar-search-imagem {
+    width: 100%;
+    padding: 1rem 1.4rem;
+    border-radius: 999px;
+    border: 1px solid #dce7ff;
+    outline: none;
+    background: #ffffff;
+    color: #202b46;
+    font-size: 1rem;
+    box-shadow: 0 8px 24px rgba(52, 120, 246, 0.15);
+}
+
+.navbar-search-imagem:focus {
+    border-color: #3478f6;
+    box-shadow: 0 0 0 4px rgba(52, 120, 246, 0.12);
+}
+
+@media (max-width: 600px) {
+    .Pesquisa .lado-visual {
+        min-height: 300px;
+    }
+
+    .tagline-imagem {
+        font-size: 1.8rem;
+    }
+}
+
+
+
+/* =========================================
+   FILTROS
+========================================= */
+
+.filtros-eventos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    padding: 24px 5vw;
+    background: #f1f6ff;
+}
+
+.filtros-eventos select,
+.filtros-eventos input {
+    flex: 1 1 210px;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #c9d9f3;
+    border-radius: 12px;
+    background: #ffffff;
+    color: #202b46;
+    font: inherit;
+}
+
+.filtros-eventos select:focus,
+.filtros-eventos input:focus {
+    outline: 2px solid #3478f6;
+    border-color: #3478f6;
+}
+
+
+/* =========================================
+   TÍTULO DOS EVENTOS
+========================================= */
+
+.titulo-eventos {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 5vw 0.5rem;
+}
+
+.titulo-eventos p {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: #202b46;
+}
+
+
+/* =========================================
+   QUANTIDADE DE RESULTADOS
+========================================= */
+
+.quantidade-resultados {
+    padding: 0 5vw;
+    margin-top: 10px;
+    color: #64748b;
+    font-size: 0.95rem;
+}
+
+
+/* =========================================
+   CARTÕES DOS EVENTOS
+========================================= */
+
+.eventos-container {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(min(100%, 260px), 1fr)
+    );
+    gap: 1.6rem;
+    justify-content: center;
+    padding: 1rem 5vw;
+}
+
+.event-card {
+    width: 100%;
+    border: 2px solid #dce7ff;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 5px 20px rgba(52, 120, 246, 0.10);
+    transition:
+        transform 0.25s,
+        box-shadow 0.25s,
+        border-color 0.25s;
+}
+
+.event-card:hover {
+    border-color: #3478f6;
+    box-shadow: 0 12px 28px rgba(52, 120, 246, 0.18);
+    transform: translateY(-5px);
+}
+
+.event-info h1 {
+    color: #202b46;
+}
+
+.mais-detalhes {
+    background: #3478f6;
+}
+
+.mais-detalhes:hover {
+    background: #514cf0;
+}
+
+
+/* =========================================
+   MENSAGEM SEM EVENTOS
+========================================= */
+
+.sem-eventos {
+    text-align: center;
+    color: #64748b;
+    padding: 2rem 1rem;
+}
+
+
+/* =========================================
+   PAGINAÇÃO
+========================================= */
+
+.paginacao-eventos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    padding: 30px 5vw 20px;
+}
+
+.paginacao-eventos button {
+    padding: 12px 28px;
+    border: 1px solid #3478f6;
+    border-radius: 12px;
+    background-color: #3478f6;
+    color: #ffffff;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.paginacao-eventos button:hover:not(:disabled) {
+    background-color: #514cf0;
+    border-color: #514cf0;
+    transform: translateY(-2px);
+}
+
+.paginacao-eventos button:disabled,
+.paginacao-eventos button[hidden] {
+    display: none;
+}
+
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+.baixo {
+    background: #202b46;
+    text-align: center;
+}
+
+.footer-content {
+    justify-content: center;
+    text-align: center;
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 900px) {
+    .eventos-container {
+        grid-template-columns: repeat(
+            auto-fit,
+            minmax(min(100%, 240px), 1fr)
+        );
+    }
+}
+
+@media (max-width: 600px) {
+    .Pesquisa .lado-visual {
+        min-height: 300px;
+    }
+
+    .tagline-imagem {
+        font-size: 1.8rem;
+    }
+
+    .titulo-eventos {
+        gap: 12px;
+        padding-top: 1.5rem;
+    }
+
+    .titulo-eventos p {
+        font-size: 1.3rem;
+    }
+
+    .eventos-container {
+        grid-template-columns: 1fr;
+    }
+
+    .paginacao-eventos {
+        padding: 24px 5vw 16px;
+        gap: 10px;
+    }
+
+    .paginacao-eventos button {
+        padding: 11px 22px;
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,115 @@
+
+/* ========================================
+   DADOS DA EMPRESA
+======================================== */
+
+#perfil-empresa {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Organização dos grupos */
+
+#campos-empresa {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+#campos-empresa fieldset {
+    border: 1px solid #dce5f5;
+    border-radius: 14px;
+    padding: 1.5rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.2rem;
+    min-width: 0;
+}
+
+#campos-empresa legend {
+    color: #202b46;
+    font-size: 1.05rem;
+    font-weight: 700;
+    padding: 0 0.6rem;
+}
+
+/* Campos */
+
+#campos-empresa label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+    color: #374151;
+    font-size: 0.9rem;
+    font-weight: 600;
+    min-width: 0;
+}
+
+#campos-empresa input {
+    width: 100%;
+    min-width: 0;
+    padding: 0.85rem 1rem;
+    border: 1px solid #dce5f5;
+    border-radius: 11px;
+    background: #f8faff;
+    color: #202b46;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.9rem;
+    transition: 0.25s ease;
+}
+
+#campos-empresa input:focus {
+    outline: none;
+    border-color: #4c4fd6;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(76, 79, 214, 0.12);
+}
+
+#campos-empresa input[readonly] {
+    background: #eef1f8;
+    color: #68758a;
+    cursor: not-allowed;
+}
+
+/* Botões */
+
+#perfil-empresa button {
+    align-self: flex-start;
+}
+
+#perfil-empresa .btn-sair {
+    margin-top: -0.8rem;
+}
+
+/* Responsividade */
+
+@media (max-width: 600px) {
+    #campos-empresa fieldset {
+        grid-template-columns: 1fr;
+        padding: 1.2rem;
+    }
+
+    #perfil-empresa button {
+        width: 100%;
+    }
+}
+
+/* Botões lado a lado */
+#perfil-empresa {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+#perfil-empresa #campos-empresa {
+    width: 100%;
+}
+
+#perfil-empresa button {
+    align-self: auto;
+    margin-top: 0;
+}

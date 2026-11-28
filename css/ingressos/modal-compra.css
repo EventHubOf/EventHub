@@ -1,0 +1,156 @@
+/* Modal de compra de ingressos (3 etapas: ingressos, pagamento, confirmação) */
+.ticket-modal-overlay {
+    position: fixed; inset: 0;
+    background: rgba(17, 12, 46, 0.6);
+    display: flex; align-items: center; justify-content: center;
+    padding: 1rem;
+    opacity: 0; visibility: hidden;
+    transition: opacity .2s, visibility .2s;
+    z-index: 1000;
+}
+.ticket-modal-overlay.active { opacity: 1; visibility: visible; }
+
+.ticket-modal {
+    width: 100%; max-width: 620px; max-height: 92vh;
+    background: #fff; color: #1f2937;
+    border-radius: 20px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+    display: flex; flex-direction: column;
+    font-family: 'Inter', 'Poppins', sans-serif;
+}
+.ticket-modal-inner { overflow-y: auto; display: flex; flex-direction: column; }
+
+.ticket-modal-header {
+    position: sticky; top: 0; z-index: 2;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1rem 1.4rem;
+    background: linear-gradient(135deg, #2c1e6b, #4c4fd6);
+    color: #fff;
+}
+.ticket-modal-header h2 { font-family: 'Poppins', sans-serif; font-size: 1.15rem; display: flex; align-items: center; gap: 0.6rem; }
+.close-ticket {
+    width: 36px; height: 36px; border-radius: 50%;
+    background: rgba(255, 255, 255, 0.18); color: #fff;
+    border: none; cursor: pointer; font-size: 1rem;
+}
+.close-ticket:hover { background: rgba(255, 255, 255, 0.32); }
+.ticket-modal-body { padding: 1.4rem; }
+
+/* indicador de etapas */
+.steps-indicator { display: flex; align-items: center; justify-content: center; margin-bottom: 1.4rem; }
+.step-dot {
+    width: 34px; height: 34px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    background: #e5e7eb; color: #6b7280; font-weight: 700;
+}
+.step-dot.active { background: #4c4fd6; color: #fff; }
+.step-dot.done { background: #16a34a; color: #fff; }
+.step-line { width: 56px; height: 4px; background: #e5e7eb; margin: 0 6px; border-radius: 2px; }
+.step-line.done { background: #16a34a; }
+
+/* etapa 1 */
+.ticket-event-summary { display: flex; gap: 1rem; align-items: center; background: #f5f6fb; border-radius: 14px; padding: 0.8rem; margin-bottom: 1.2rem; }
+.ticket-event-summary img { width: 92px; height: 70px; border-radius: 10px; object-fit: cover; }
+.ticket-event-summary-info h3 { font-family: 'Poppins', sans-serif; font-size: 1rem; color: #2c1e6b; margin-bottom: 0.3rem; }
+.ticket-event-summary-info p { font-size: 0.85rem; color: #6b7280; display: flex; gap: 0.4rem; align-items: center; }
+
+.ticket-section-title { font-family: 'Poppins', sans-serif; font-weight: 600; color: #2c1e6b; margin: 1rem 0 0.7rem; display: flex; gap: 0.5rem; align-items: center; }
+.ticket-types { display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 0.5rem; }
+.ticket-type-card {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0.9rem 1rem; border: 2px solid #e5e7eb; border-radius: 12px; cursor: pointer;
+    transition: border-color .15s, background .15s;
+}
+.ticket-type-card:hover { border-color: #bbd8f9; }
+.ticket-type-card.selected { border-color: #4c4fd6; background: #eef0ff; }
+.ticket-type-info h4 { font-family: 'Poppins', sans-serif; font-size: 0.98rem; color: #1f2937; }
+.ticket-type-info p { font-size: 0.82rem; color: #6b7280; }
+.ticket-type-price { font-family: 'Poppins', sans-serif; font-weight: 700; color: #2c1e6b; }
+
+.quantity-selector { display: flex; align-items: center; gap: 1.2rem; }
+.quantity-btn {
+    width: 40px; height: 40px; border-radius: 50%;
+    border: 2px solid #4c4fd6; background: #fff; color: #4c4fd6; cursor: pointer; font-size: 0.9rem;
+}
+.quantity-btn:hover { background: #4c4fd6; color: #fff; }
+.quantity-value { font-family: 'Poppins', sans-serif; font-size: 1.4rem; font-weight: 700; min-width: 2ch; text-align: center; }
+
+.order-summary { background: #f5f6fb; border-radius: 14px; padding: 1rem 1.1rem; margin-bottom: 1.2rem; }
+.order-summary h4 { font-family: 'Poppins', sans-serif; color: #2c1e6b; margin-bottom: 0.6rem; display: flex; gap: 0.5rem; align-items: center; }
+.order-line { display: flex; justify-content: space-between; gap: 1rem; padding: 0.35rem 0; font-size: 0.92rem; }
+.order-line.total { border-top: 1px dashed #cbd0e6; margin-top: 0.4rem; padding-top: 0.7rem; font-weight: 700; color: #2c1e6b; font-size: 1.02rem; }
+
+.btn-finalizar {
+    width: 100%; padding: 0.95rem 1rem;
+    background: #4c4fd6; color: #fff; border: none; border-radius: 12px;
+    font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 1rem; cursor: pointer;
+    display: flex; align-items: center; justify-content: center; gap: 0.6rem;
+}
+.btn-finalizar:hover { background: #2e1f8c; }
+.btn-voltar-etapa {
+    width: 100%; margin-top: 0.7rem; padding: 0.8rem 1rem;
+    background: transparent; color: #4c4fd6; border: 2px solid #e5e7eb; border-radius: 12px;
+    font-weight: 600; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 0.5rem;
+}
+.btn-voltar-etapa:hover { border-color: #4c4fd6; }
+
+/* etapa 2 */
+.payment-methods { display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 1rem; }
+.payment-method {
+    display: flex; align-items: center; gap: 0.9rem;
+    padding: 0.85rem 1rem; border: 2px solid #e5e7eb; border-radius: 12px; cursor: pointer;
+}
+.payment-method:hover { border-color: #bbd8f9; }
+.payment-method.selected { border-color: #4c4fd6; background: #eef0ff; }
+.payment-method-icon { width: 42px; height: 42px; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 1.2rem; }
+.payment-method-icon.pix { background: #14a085; }
+.payment-method-icon.debito { background: #2563eb; }
+.payment-method-icon.credito { background: #7c3aed; }
+.payment-method-info { flex: 1; }
+.payment-method-info h4 { font-family: 'Poppins', sans-serif; font-size: 0.95rem; }
+.payment-method-info p { font-size: 0.8rem; color: #6b7280; }
+.payment-method-radio { width: 20px; height: 20px; border-radius: 50%; border: 2px solid #cbd0e6; position: relative; }
+.payment-method.selected .payment-method-radio { border-color: #4c4fd6; }
+.payment-method.selected .payment-method-radio::after { content: ""; position: absolute; inset: 3px; border-radius: 50%; background: #4c4fd6; }
+
+.payment-details { display: none; margin-bottom: 1.2rem; }
+.payment-details.show { display: block; }
+
+.pix-box { text-align: center; background: #f5f6fb; border-radius: 14px; padding: 1.2rem; }
+.pix-icon { font-size: 2.2rem; color: #14a085; margin-bottom: 0.3rem; }
+.pix-box h4 { font-family: 'Poppins', sans-serif; color: #2c1e6b; }
+.pix-box p { font-size: 0.85rem; color: #6b7280; margin: 0.3rem 0 0.8rem; }
+.pix-code { font-family: monospace; font-size: 0.72rem; word-break: break-all; background: #fff; border: 1px dashed #cbd0e6; border-radius: 10px; padding: 0.7rem; margin-bottom: 0.8rem; }
+.btn-copiar-pix { background: #14a085; color: #fff; border: none; border-radius: 10px; padding: 0.6rem 1.1rem; font-weight: 600; cursor: pointer; display: inline-flex; gap: 0.5rem; align-items: center; }
+
+.card-form { background: #f5f6fb; border-radius: 14px; padding: 1.1rem; display: flex; flex-direction: column; gap: 0.8rem; }
+.form-group { display: flex; flex-direction: column; gap: 0.3rem; }
+.form-group label { font-size: 0.82rem; font-weight: 600; color: #374151; }
+.form-group input, .form-group select {
+    padding: 0.7rem 0.8rem; border: 1px solid #d1d5db; border-radius: 10px; font-size: 0.95rem; font-family: inherit; background: #fff;
+}
+.form-group input:focus, .form-group select:focus { outline: none; border-color: #4c4fd6; }
+.form-row { display: flex; gap: 0.8rem; }
+.form-row .form-group { flex: 1; }
+.card-number-group { position: relative; }
+.card-number-group input { width: 100%; padding-right: 2.6rem; }
+.card-brand { position: absolute; right: 0.8rem; bottom: 0.75rem; color: #6b7280; }
+.installments-info { display: flex; gap: 0.5rem; align-items: center; font-size: 0.82rem; color: #4b5563; }
+
+/* etapa 3 */
+.ticket-success { display: none; text-align: center; }
+.ticket-success.show { display: block; }
+.success-icon { width: 72px; height: 72px; border-radius: 50%; background: #16a34a; color: #fff; font-size: 2rem; display: flex; align-items: center; justify-content: center; margin: 0.5rem auto 1rem; }
+.ticket-success h3 { font-family: 'Poppins', sans-serif; color: #2c1e6b; margin-bottom: 0.3rem; }
+.ticket-success > p { color: #6b7280; font-size: 0.9rem; margin-bottom: 1rem; }
+.success-details { background: #f5f6fb; border-radius: 14px; padding: 0.9rem 1.1rem; margin-bottom: 1rem; text-align: left; }
+.code { font-family: monospace; font-size: 1.3rem; font-weight: 700; letter-spacing: 0.12em; color: #2c1e6b; background: #eef0ff; border: 2px dashed #4c4fd6; border-radius: 12px; padding: 0.9rem; margin-bottom: 1.1rem; }
+
+@media (max-width: 520px) {
+    .form-row { flex-direction: column; }
+    .step-line { width: 32px; }
+}
+
+/* QR Code de demonstração, centralizado e responsivo. */
+#pixQr { display: block; width: 240px; max-width: 100%; height: auto; margin: 1rem auto; border: 1px solid #e1e4f2; border-radius: 8px; }

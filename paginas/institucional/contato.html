@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contato | Event Hub</title>
+
+    <!-- Fonte utilizada no site -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Arquivo CSS da página de contato -->
+    <link rel="stylesheet" href="../../css/institucional/contato.css">
+    <link rel="stylesheet" href="../../css/responsivo.css">
+    <link rel="stylesheet" href="../../css/cabecalho.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body id="topo">
+
+    <!-- Cabeçalho do site -->
+    <header class="cabecalho">
+
+        <div class="container cabecalho-conteudo">
+
+            <!-- Logo do EventHub -->
+            <a href="../../index.html" class="marca">
+                <img src="../../imagens/Tipografia-logo-1-com-ingresso-grudado.png" alt="Logo Event Hub">
+            </a>
+
+            <!-- Menu de navegação -->
+            <nav class="menu">
+                <a href="../../index.html">Início</a>
+                <a href="../../paginas/institucional/sobre_nos.html">Quem somos</a>
+                <a href="../../paginas/institucional/contato.html">Contato</a>
+            </nav>
+
+            <!-- Botões de acesso -->
+            <div class="botoes-menu">
+
+                <!-- Botão para visualizar os eventos -->
+                <a href="../../paginas/eventos/dashboard.html" class="botao-eventos">
+                    Ver eventos
+                </a>
+
+                <!-- Botão para entrar na conta -->
+                <a href="../../paginas/login/login.html" class="botao-entrar" id="header-login">
+                    Entrar
+                </a>
+
+                <!-- Botão para realizar o cadastro -->
+                <a href="../../paginas/cadastro/cadastro.html" class="botao-cadastrar" id="header-register">
+                    Cadastrar
+                </a>
+
+                <a href="../../index.html" class="botao-eventos" id="header-logout" hidden>Sair</a>
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+
+        <!-- Apresentação da página de contato -->
+        <section class="contato-inicio">
+
+            <div class="container contato-inicio-conteudo">
+
+                <!-- Texto de apresentação -->
+                <div class="contato-texto">
+
+                    <span class="etiqueta">
+                        ✉ Fale com a gente
+                    </span>
+
+                    <h1>
+                        Entre em contato
+                        <span>conosco!</span>
+                    </h1>
+
+                    <p>
+                        Estamos aqui para te ajudar! Se tiver alguma dúvida,
+                        sugestão ou precisar de suporte, entre em contato
+                        com a nossa equipe. Será um prazer falar com você!
+                    </p>
+
+                    <a href="#formulario" class="botao-principal">
+                        Enviar uma mensagem
+                    </a>
+
+                </div>
+
+                <!-- Imagem de destaque -->
+                <div class="contato-imagem">
+
+                    <!-- Imagem de um evento -->
+                    <img
+                        src="../../imagens/evento.jpg"
+                        alt="Público aproveitando um evento musical"
+                    >
+
+                    <!-- Legenda da imagem -->
+                    <div class="imagem-legenda">
+
+                        <span>🎵</span>
+
+                        <div>
+                            <strong>Grandes momentos</strong>
+                            <p>Começam com você.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Área com informações e formulário -->
+        <section class="contato-conteudo" id="contato">
+
+            <div class="container contato-colunas">
+
+                <!-- Cartões com informações de contato -->
+                <div class="contato-informacoes">
+
+                    <!-- Cartão de e-mail -->
+                    <div class="cartao-contato">
+
+                        <div class="contato-icone">
+                            ✉
+                        </div>
+
+                        <div>
+                            <h2>E-mail</h2>
+
+                            <p>Tem alguma dúvida ou sugestão?</p>
+
+                            <a href="mailto:contato@eventhub.com">
+                                contato@eventhub.com
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <!-- Cartão de atendimento -->
+                    <div class="cartao-contato">
+
+                        <div class="contato-icone">
+                            ♡
+                        </div>
+
+                        <div>
+                            <h2>Nosso atendimento</h2>
+
+                            <p>
+                                Estamos aqui para ouvir suas dúvidas,
+                                sugestões e opiniões.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <!-- Cartão de suporte -->
+                    <div class="cartao-contato">
+
+                        <div class="contato-icone">
+                            ?
+                        </div>
+
+                        <div>
+                            <h2>Precisa de ajuda?</h2>
+
+                            <p>
+                                Envie sua mensagem pelo formulário
+                                e conte como podemos ajudar.
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Formulário de contato -->
+                <div class="formulario-cartao" id="formulario">
+
+                    <h2>Envie uma mensagem</h2>
+
+                    <p class="formulario-descricao">
+                        Preencha os campos abaixo para entrar em contato
+                        com a equipe do EventHub.
+                    </p>
+
+                    <form action="#" method="post">
+
+                        <!-- Nome e e-mail -->
+                        <div class="campos-linha">
+
+                            <div class="campo">
+                                <label for="nome">Nome completo *</label>
+
+                                <input
+                                    type="text"
+                                    id="nome"
+                                    name="nome"
+                                    placeholder="Digite seu nome"
+                                    required
+                                >
+                            </div>
+
+                            <div class="campo">
+                                <label for="email">E-mail *</label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="Digite seu e-mail"
+                                    required
+                                >
+                            </div>
+
+                        </div>
+
+                        <!-- Assunto da mensagem -->
+                        <div class="campo">
+                            <label for="assunto">Assunto *</label>
+
+                            <select id="assunto" name="assunto" required>
+
+                                <option value="" disabled selected>
+                                    Selecione um assunto
+                                </option>
+
+                                <option value="duvida">
+                                    Dúvida
+                                </option>
+
+                                <option value="ingresso">
+                                    Compra de ingressos
+                                </option>
+
+                                <option value="evento">
+                                    Informações sobre eventos
+                                </option>
+
+                                <option value="sugestao">
+                                    Sugestão
+                                </option>
+
+                                <option value="outro">
+                                    Outro assunto
+                                </option>
+
+                            </select>
+                        </div>
+
+                        <!-- Mensagem do usuário -->
+                        <div class="campo">
+                            <label for="mensagem">Mensagem *</label>
+
+                            <textarea
+                                id="mensagem"
+                                name="mensagem"
+                                rows="5"
+                                placeholder="Escreva sua mensagem..."
+                                required
+                            ></textarea>
+                        </div>
+
+                        <!-- Botão para enviar o formulário -->
+                        <button type="submit" class="botao-enviar">
+                            <span>➤</span>
+                            Enviar mensagem
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Rodapé do site -->
+    <footer class="rodape">
+
+        <div class="container rodape-conteudo">
+
+            <!-- Logo e descrição -->
+            <div class="rodape-marca">
+
+                <!-- Ao clicar na logo, a pessoa volta ao início -->
+                <a href="#contato" class="logo-rodape">
+                    <img src="../../imagens/Tipografia-logo-1-com-ingresso-grudado.png" alt="Logo Event Hub">
+                </a>
+
+                <p>
+                    Conectando pessoas a experiências incríveis.
+                </p>
+
+            </div>
+
+            <!-- Informações de contato -->
+            <div class="rodape-contato">
+
+                <h2>Entre em contato</h2>
+
+                <p>Tem alguma dúvida ou sugestão?</p>
+
+                <a href="mailto:contato@eventhub.com">
+                    contato@eventhub.com
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Direitos autorais -->
+        <div class="rodape-final">
+            <p>&copy; 2026 Event Hub. Todos os direitos reservados.</p>
+        </div>
+
+    </footer>
+
+    <script src="../../js/funcoes/sincronizar_json.js"></script>
+    <script src="../../js/funcoes/autenticacao.js"></script>
+    <script src="../../js/funcoes/cabecalho.js"></script>
+</body>
+
+</html>

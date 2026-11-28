@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/eventos/style.css">
+    <link rel="stylesheet" href="../../css/eventos/imagens_eventos.css">
+    <link rel="stylesheet" href="../../css/eventos/dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="../../imagens/logo-event-hub.png">
+    <link rel="stylesheet" href="../../css/responsivo.css">
+    <link rel="stylesheet" href="../../css/cabecalho.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="cabecalho">
+
+        <div class="container cabecalho-conteudo">
+
+            <!-- Logo do EventHub -->
+            <a href="../../index.html" class="marca">
+                <img src="../../imagens/Tipografia-logo-1-com-ingresso-grudado.png" alt="Logo Event Hub">
+            </a>
+
+            <!-- Menu de navegação -->
+            <nav class="menu">
+                <a href="../../index.html">Início</a>
+                <a href="../../paginas/institucional/sobre_nos.html">Quem somos</a>
+                <a href="../../paginas/institucional/contato.html">Contato</a>
+            </nav>
+
+            <!-- Botões de acesso -->
+            <div class="botoes-menu">
+
+                <!-- Botão para visualizar os eventos -->
+                <a href="../../paginas/eventos/dashboard.html" class="botao-eventos">
+                    Ver eventos
+                </a>
+
+                <!-- Botão para entrar na conta -->
+                <a href="../../paginas/login/login.html" class="botao-entrar" id="header-login">
+                    Entrar
+                </a>
+
+                <!-- Botão para realizar o cadastro -->
+                <a href="../../paginas/cadastro/cadastro.html" class="botao-cadastrar" id="header-register">
+                    Cadastrar
+                </a>
+
+                <a href="../../index.html" class="botao-eventos" id="header-logout" hidden>Sair</a>
+            </div>
+
+        </div>
+
+    </header>
+
+<main style="background-color: var(--white);">
+    <div>
+        <div class="Pesquisa">
+            <section class="lado-visual">
+                <div class="foto-fundo"></div>
+
+                <div class="pesquisa-conteudo">
+                    <p class="tagline-imagem">Grandes eventos,<br>emoções reais!</p>
+
+                    <div class="pesquisa-imagem">
+                        <input type="search" id="pesquisa-eventos" class="navbar-search-imagem" placeholder="Pesquisar...">
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div class="filtros-eventos" id="filtros-eventos">
+            <select id="filtro-tag" aria-label="Filtrar por tag">
+                <option value="">Todas as tags</option>
+            </select>
+
+            <input type="date" id="filtro-data" aria-label="Filtrar por data">
+
+            <select id="filtro-local" aria-label="Filtrar por cidade ou estado">
+                <option value="">Todas as cidades/estados</option>
+            </select>
+        </div>
+
+        <div class="titulo-eventos">
+            <p>Principais eventos</p>
+        </div>
+    </div>
+
+    <p id="quantidade-resultados" class="quantidade-resultados" aria-live="polite"></p>
+    <div class="eventos-container" id="container-eventos"></div>
+    
+            <div class="paginacao-eventos" id="paginacao-eventos">
+            <button type="button" id="pagina-anterior" disabled>Anterior</button>
+            <button type="button" id="ver-mais">Ver mais</button>
+        </div>
+</main>
+
+    <footer class="baixo">
+        <hr>
+
+        <div class="footer-title">
+            <h2><strong>Informações</strong></h2>
+        </div>
+
+        <main class="footer-content">
+
+            <article class="cartão">
+                <p class="footer-heading">Participe:<br></p>
+                <p class="sub_titulo">Crie seu perfil musical<br></p>
+                <p class="sub_titulo">Envie suas duvidas<br></p>
+                <p class="sub_titulo">Envie postagens<br></p>
+                <p class="sub_titulo">Correções de postagens<br></p>
+            </article>
+
+            <article class="cartão">
+                <p class="footer-heading">Sobre o site:<br></p>
+                <p class="sub_titulo">Ajuda<br></p>
+                <p class="sub_titulo">Termos de uso e privacidade<br></p>
+                <p class="sub_titulo">Sobre postagens<br></p>
+                <p class="sub_titulo">Padrões para envios<br></p>
+            </article>
+
+            <article class="cartão">
+                <p class="footer-heading">Nosso site:<br></p>
+                <p class="sub_titulo">Página inicial<br></p>
+                <p class="sub_titulo">Lista de postagens<br></p>
+                <p class="sub_titulo">Envie sugestôes<br></p>
+            </article>
+
+        </main>
+
+        <h3 class="footer-copyright"><strong>© 2026 Todos os direitos reservados a Event-hub</strong></h3>
+    </footer>
+
+    <script src="../../js/funcoes/sincronizar_json.js"></script>
+    <script src="../../js/funcoes/autenticacao.js"></script>
+    <script src="../../js/funcoes/cabecalho.js"></script>
+    <script src="../../js/eventos/armazenamento_eventos.js"></script>
+    <script src="../../js/eventos/abrir_detalhes.js"></script>
+    <script src="../../js/eventos/filtrar_eventos.js"></script>
+</body>
+</html>

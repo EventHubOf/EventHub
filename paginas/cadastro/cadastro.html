@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - Event Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/cadastro/style.css">
+    <link rel="stylesheet" href="../../css/cadastro/cadastro.css">
+    <link rel="stylesheet" href="../../css/responsivo.css">
+    <link rel="stylesheet" href="../../css/cabecalho.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="cabecalho">
+
+        <div class="container cabecalho-conteudo">
+
+            <!-- Logo do EventHub -->
+            <a href="../../index.html" class="marca">
+                <img src="../../imagens/Tipografia-logo-1-com-ingresso-grudado.png" alt="Logo Event Hub">
+            </a>
+
+            <!-- Menu de navegação -->
+            <nav class="menu">
+                <a href="../../index.html">Início</a>
+                <a href="../../paginas/institucional/sobre_nos.html">Quem somos</a>
+                <a href="../../paginas/institucional/contato.html">Contato</a>
+            </nav>
+
+            <!-- Botões de acesso -->
+            <div class="botoes-menu">
+
+                <!-- Botão para visualizar os eventos -->
+                <a href="../../paginas/eventos/dashboard.html" class="botao-eventos">
+                    Ver eventos
+                </a>
+
+                <!-- Botão para entrar na conta -->
+                <a href="../../paginas/login/login.html" class="botao-entrar" id="header-login">
+                    Entrar
+                </a>
+
+                <!-- Botão para realizar o cadastro -->
+                <a href="../../paginas/cadastro/cadastro.html" class="botao-cadastrar" id="header-register">
+                    Cadastrar
+                </a>
+
+                <a href="../../index.html" class="botao-eventos" id="header-logout" hidden>Sair</a>
+            </div>
+
+        </div>
+
+    </header>
+
+    <main class="conteudo-cadastro">
+        <div class="container-tela">
+            <div class="texto-centralizado">
+                <h1>Cadastre-se</h1>
+                <p>Escolha como você quer se cadastrar:</p>
+            </div>
+        </div>
+
+        <div class="container-cadastro">
+            <div class="opcao-cadastro">
+                <div class="icone-circulo">
+                    <img src="../../imagens/icone_pessoa.png" style="width: 85px; height: 85px;">
+                </div>
+                <h2>Usuário</h2>
+                <p>Acesse eventos, compre seus ingressos e gerencie sua conta.</p>
+                <a href="../../paginas/usuario/cadastro_usuario.html" class="seta-avancar">→</a>
+            </div>
+
+            <div class="opcao-cadastro">
+                <div class="icone-circulo">
+                    <img src="../../imagens/icone_empresa.png" style="width: 65px; height: 65px;">
+                </div>
+                <h2>Empresa</h2>
+                <p>Cadastre sua empresa, crie eventos e gerencie seu perfil</p>
+                <a href="../../paginas/empresa/cadastro_empresa.html" class="seta-avancar">→</a>
+            </div>
+        </div>
+    </main>
+
+    <a href="../../paginas/login/login.html" class="voltar-login">← Voltar para o login</a>
+
+    <script src="../../js/funcoes/sincronizar_json.js"></script>
+    <script src="../../js/funcoes/autenticacao.js"></script>
+    <script src="../../js/funcoes/cabecalho.js"></script>
+</body>
+</html>

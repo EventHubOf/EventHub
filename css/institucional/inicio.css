@@ -1,0 +1,703 @@
+/* Remove as margens e os espaçamentos padrões dos elementos.
+   O box-sizing facilita o controle do tamanho dos elementos. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Faz a rolagem até as seções acontecer suavemente. */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 20px;
+}
+
+/* Define a fonte, a cor de fundo e a cor padrão dos textos. */
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #ffffff;
+    color: #202b46;
+}
+
+/* Remove o sublinhado dos links. */
+a {
+    text-decoration: none;
+}
+
+/* Define a largura do conteúdo e centraliza o container. */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* =========================
+   CABEÇALHO
+========================= */
+
+/* Define o fundo branco e a sombra suave do cabeçalho. */
+.cabecalho {
+    width: 100%;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(32, 43, 70, 0.10);
+    position: relative;
+    z-index: 10;
+}
+
+/* Alinha a logo, os links e os botões na mesma linha. */
+.cabecalho-conteudo {
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+/* Impede que a logo seja espremida. */
+.marca {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+/* Define o tamanho da logo do cabeçalho. */
+.marca img {
+    display: block;
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Organiza os links do menu horizontalmente. */
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-shrink: 0;
+}
+
+/* Define a fonte, o tamanho e a cor dos links. */
+.menu a {
+    color: #514cf0;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: color 0.3s;
+}
+
+/* Muda a cor dos links quando o mouse passa por cima. */
+.menu a:hover {
+    color: #3478f6;
+}
+
+/* Organiza os botões do cabeçalho lado a lado. */
+.botoes-menu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+/* Define os estilos compartilhados pelos botões do cabeçalho. */
+.botao-eventos,
+.botao-entrar,
+.botao-cadastrar {
+    display: inline-block;
+    padding: 12px 16px;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: center;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+/* Define a aparência do botão Ver eventos. */
+.botao-eventos {
+    color: #514cf0;
+    border-color: #514cf0;
+    background-color: #ffffff;
+}
+
+/* Muda a aparência do botão Ver eventos ao passar o mouse. */
+.botao-eventos:hover {
+    background-color: #edf4ff;
+    color: #3478f6;
+    transform: translateY(-2px);
+}
+
+/* Define a aparência do botão Entrar. */
+.botao-entrar {
+    color: #3478f6;
+    border-color: #3478f6;
+    background-color: #ffffff;
+}
+
+/* Muda a aparência do botão Entrar ao passar o mouse. */
+.botao-entrar:hover {
+    background-color: #f1f6ff;
+}
+
+/* Define a aparência do botão Cadastrar. */
+.botao-cadastrar {
+    color: #ffffff;
+    background-color: #3478f6;
+    border-color: #3478f6;
+    box-shadow: 0 5px 15px rgba(52, 120, 246, 0.18);
+}
+
+/* Escurece o botão Cadastrar ao passar o mouse. */
+.botao-cadastrar:hover {
+    background-color: #2264df;
+    transform: translateY(-2px);
+}
+
+/* =========================
+   CAPA INSTITUCIONAL
+========================= */
+
+/* Define o espaçamento e o fundo da seção inicial. */
+.inicio {
+    padding: 75px 0 90px;
+    overflow: hidden;
+    background:
+        radial-gradient(
+            circle at 90% 10%,
+            #edf4ff 0,
+            transparent 35%
+        ),
+        #ffffff;
+}
+
+/* Divide a seção em duas colunas e centraliza os elementos. */
+.inicio-conteudo {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 65px;
+}
+
+/* Limita a largura do conteúdo textual. */
+.inicio-texto {
+    max-width: 540px;
+}
+
+/* Estiliza a etiqueta acima do título principal. */
+.etiqueta {
+    display: inline-block;
+    padding: 10px 15px;
+    margin-bottom: 24px;
+    border: 1px solid #e0eaff;
+    border-radius: 30px;
+    background-color: #edf4ff;
+    color: #3478f6;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Define o tamanho, a cor e o espaçamento do título principal. */
+.inicio-texto h1 {
+    margin-bottom: 22px;
+    color: #202b46;
+    font-size: clamp(36px, 4.2vw, 55px);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -2px;
+}
+
+/* Destaca em azul a parte do título que está dentro de span. */
+.inicio-texto h1 span {
+    display: block;
+    color: #3478f6;
+}
+
+/* Define a aparência do parágrafo de apresentação. */
+.inicio-texto > p {
+    max-width: 480px;
+    margin-bottom: 30px;
+    color: #6d7890;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* Organiza os botões da seção inicial. */
+.inicio-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+}
+
+/* Define os estilos compartilhados pelos botões da seção inicial. */
+.botao-principal,
+.botao-secundario {
+    display: inline-block;
+    padding: 14px 21px;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+    text-align: center;
+    transition: 0.3s;
+}
+
+/* Estiliza o botão principal com fundo azul e sombra. */
+.botao-principal {
+    background-color: #3478f6;
+    color: #ffffff;
+    box-shadow: 0 7px 18px rgba(52, 120, 246, 0.2);
+}
+
+/* Escurece o botão principal ao passar o mouse. */
+.botao-principal:hover {
+    background-color: #2264df;
+    transform: translateY(-2px);
+}
+
+/* Define a cor do botão secundário. */
+.botao-secundario {
+    color: #3478f6;
+    border-color: #3478f6;
+    background-color: #ffffff;
+}
+
+/* Adiciona um fundo azul-claro ao botão secundário. */
+.botao-secundario:hover {
+    background-color: #edf4ff;
+    transform: translateY(-2px);
+}
+
+/* Organiza o ícone e o texto abaixo dos botões. */
+.inicio-detalhe {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+/* Define o tamanho e a cor do ícone decorativo. */
+.detalhe-icone {
+    color: #f0b429;
+    font-size: 23px;
+}
+
+/* Define a aparência do texto ao lado do ícone. */
+.inicio-detalhe p {
+    color: #7c879c;
+    font-size: 12px;
+}
+
+/* =========================
+   IMAGEM DA CAPA
+========================= */
+
+/* Cria uma moldura ao redor da imagem. */
+.inicio-imagem {
+    position: relative;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid #e8efff;
+    border-radius: 24px;
+    background-color: #ffffff;
+    box-shadow: 0 18px 45px rgba(41, 78, 143, 0.12);
+}
+
+/* Define o tamanho da imagem e ajusta seu conteúdo. */
+.inicio-imagem > img {
+    display: block;
+    width: 100%;
+    height: 400px;
+    border-radius: 17px;
+    object-fit: cover;
+}
+
+/* Posiciona a legenda sobre a parte inferior da imagem. */
+.imagem-legenda {
+    position: absolute;
+    right: -15px;
+    bottom: 28px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    max-width: calc(100% - 20px);
+    padding: 14px 18px;
+    border: 1px solid #edf0f7;
+    border-radius: 13px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 25px rgba(32, 43, 70, 0.12);
+}
+
+/* Centraliza o ícone da legenda dentro de um espaço quadrado. */
+.imagem-legenda > span {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    place-items: center;
+    border-radius: 11px;
+    background-color: #fff5d8;
+    color: #d99b00;
+    font-size: 20px;
+}
+
+/* Define a cor e o tamanho do título da legenda. */
+.imagem-legenda strong {
+    color: #202b46;
+    font-size: 12px;
+}
+
+/* Define a aparência do texto menor da legenda. */
+.imagem-legenda p {
+    margin-top: 5px;
+    color: #7c879c;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+/* =========================
+   RODAPÉ
+========================= */
+
+/* Define o fundo e a linha superior do rodapé. */
+.rodape {
+    width: 100%;
+    background-color: #ffffff;
+    border-top: 1px solid #edf0f7;
+}
+
+/* Organiza a logo e o contato em duas colunas. */
+.rodape-conteudo {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 40px;
+    padding-top: 40px;
+    padding-bottom: 35px;
+}
+
+/* Organiza a logo e o texto de apresentação. */
+.rodape-marca {
+    width: 50%;
+    min-width: 0;
+}
+
+/* Permite clicar na logo para voltar ao topo da página. */
+.logo-rodape {
+    display: inline-block;
+}
+
+/* Define o tamanho e o espaçamento da logo do rodapé. */
+.logo-rodape img {
+    display: block;
+    width: 225px;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+/* Define a aparência da descrição abaixo da logo. */
+.rodape-marca p {
+    color: #6d7890;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Mantém a área de contato na coluna direita. */
+.rodape-contato {
+    width: 50%;
+    min-width: 0;
+    text-align: left;
+}
+
+/* Estiliza o título da área de contato. */
+.rodape-contato h2 {
+    margin-bottom: 12px;
+    color: #202b46;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* Estiliza o texto de contato. */
+.rodape-contato p {
+    margin-bottom: 8px;
+    color: #6d7890;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Estiliza o e-mail de contato. */
+.rodape-contato a {
+    display: inline-block;
+    max-width: 100%;
+    color: #3478f6;
+    font-size: 14px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+/* Muda a cor do e-mail ao passar o mouse. */
+.rodape-contato a:hover {
+    color: #2264df;
+}
+
+/* Organiza a faixa dos direitos autorais. */
+.rodape-final {
+    width: 100%;
+    padding: 18px 5%;
+    border-top: 1px solid #edf0f7;
+    text-align: center;
+}
+
+/* Define a aparência dos direitos autorais. */
+.rodape-final p {
+    color: #7c879c;
+    font-size: 12px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+/* =========================
+   RESPONSIVIDADE PARA TABLETS
+========================= */
+
+/* Ajusta o layout em telas de até 1050 pixels. */
+@media (max-width: 1050px) {
+
+    /* Reduz os espaços do cabeçalho. */
+    .cabecalho-conteudo {
+        gap: 15px;
+    }
+
+    /* Reduz o tamanho da logo do cabeçalho. */
+    .marca img {
+        width: 150px;
+    }
+
+    /* Reduz o espaço entre os links. */
+    .menu {
+        gap: 18px;
+    }
+
+    /* Diminui o tamanho dos links. */
+    .menu a {
+        font-size: 16px;
+    }
+
+    /* Reduz o espaço entre o texto e a imagem. */
+    .inicio-conteudo {
+        gap: 40px;
+    }
+
+    /* Reduz a altura da imagem para telas menores. */
+    .inicio-imagem > img {
+        height: 360px;
+    }
+
+    /* Ajusta a posição da legenda sobre a imagem. */
+    .imagem-legenda {
+        right: 5px;
+    }
+
+    /* Reduz o espaço entre as colunas do rodapé. */
+    .rodape-conteudo {
+        gap: 25px;
+    }
+
+    /* Reduz o tamanho da logo no rodapé. */
+    .logo-rodape img {
+        width: 200px;
+    }
+}
+
+/* =========================
+   RESPONSIVIDADE PARA CELULARES
+========================= */
+
+/* Ajusta o layout em telas de até 700 pixels. */
+@media (max-width: 700px) {
+
+    /* Organiza os elementos do cabeçalho em linhas. */
+    .cabecalho-conteudo {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 18px 0;
+        gap: 18px;
+    }
+
+    /* Centraliza a logo e ajusta sua largura. */
+    .marca img {
+        width: 155px;
+    }
+
+    /* Centraliza os links e permite que ocupem mais de uma linha. */
+    .menu {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    /* Reduz o tamanho dos links do menu. */
+    .menu a {
+        font-size: 15px;
+    }
+
+    /* Centraliza os botões do cabeçalho. */
+    .botoes-menu {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    /* Reduz o espaçamento vertical da seção inicial. */
+    .inicio {
+        padding: 50px 0 65px;
+    }
+
+    /* Coloca o texto e a imagem um abaixo do outro. */
+    .inicio-conteudo {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 40px;
+    }
+
+    /* Permite que o texto ocupe toda a largura disponível. */
+    .inicio-texto {
+        max-width: 100%;
+    }
+
+    /* Ajusta o tamanho do título para telas menores. */
+    .inicio-texto h1 {
+        font-size: clamp(34px, 8vw, 43px);
+        letter-spacing: -1.5px;
+    }
+
+    /* Mantém a leitura do parágrafo confortável no celular. */
+    .inicio-texto > p {
+        font-size: 14px;
+    }
+
+    /* Reduz a altura da imagem. */
+    .inicio-imagem > img {
+        height: 320px;
+    }
+
+    /* Reposiciona a legenda dentro da imagem. */
+    .imagem-legenda {
+        right: 15px;
+        bottom: 18px;
+    }
+
+    /* Coloca a logo e o contato um abaixo do outro. */
+    .rodape-conteudo {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+    /* Permite que as duas áreas ocupem toda a largura. */
+    .rodape-marca,
+    .rodape-contato {
+        width: 100%;
+    }
+
+    /* Reduz o tamanho da logo em telas menores. */
+    .logo-rodape img {
+        width: 190px;
+    }
+
+    /* Ajusta o tamanho do título de contato. */
+    .rodape-contato h2 {
+        font-size: 20px;
+    }
+
+    /* Mantém os direitos autorais dentro da tela. */
+    .rodape-final p {
+        font-size: 11px;
+    }
+}
+
+/* =========================
+   RESPONSIVIDADE PARA CELULARES PEQUENOS
+========================= */
+
+/* Aplica ajustes extras em telas de até 400 pixels. */
+@media (max-width: 400px) {
+
+    /* Aumenta um pouco a largura ocupada pelo conteúdo. */
+    .container {
+        width: 92%;
+    }
+
+    /* Diminui o espaço entre os links do menu. */
+    .menu {
+        gap: 12px;
+    }
+
+    /* Reduz a fonte dos links para caberem em telas estreitas. */
+    .menu a {
+        font-size: 13px;
+    }
+
+    /* Ajusta o tamanho interno e a fonte dos botões do cabeçalho. */
+    .botao-eventos,
+    .botao-entrar,
+    .botao-cadastrar {
+        padding: 11px 13px;
+        font-size: 12px;
+    }
+
+    /* Reduz o tamanho do título principal. */
+    .inicio-texto h1 {
+        font-size: 32px;
+    }
+
+    /* Organiza os botões da seção inicial verticalmente. */
+    .inicio-botoes {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    /* Centraliza o texto dos botões em telas pequenas. */
+    .botao-principal,
+    .botao-secundario {
+        text-align: center;
+    }
+
+    /* Reduz a altura da imagem. */
+    .inicio-imagem > img {
+        height: 250px;
+    }
+
+    /* Ajusta a posição e o espaçamento interno da legenda. */
+    .imagem-legenda {
+        right: 10px;
+        bottom: 15px;
+        padding: 11px 13px;
+    }
+
+    /* Reduz o tamanho do ícone da legenda. */
+    .imagem-legenda > span {
+        width: 36px;
+        height: 36px;
+    }
+
+    /* Reduz o espaçamento superior do rodapé. */
+    .rodape-conteudo {
+        gap: 25px;
+    }
+
+    /* Diminui o tamanho do título de contato. */
+    .rodape-contato h2 {
+        font-size: 18px;
+    }
+
+    /* Ajusta o tamanho do texto dos direitos autorais. */
+    .rodape-final p {
+        font-size: 11px;
+    }
+}

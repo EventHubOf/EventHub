@@ -1,0 +1,21 @@
+/* ============================================================
+   FOTOS DOS EVENTOS - tudo aqui, nada no JSON.
+   Cada evento recebe a foto da sua categoria (classe foto-<categoria>).
+   Para trocar uma foto, mude apenas o arquivo no url() abaixo.
+   Os caminhos são relativos a este arquivo (css/eventos/).
+   ============================================================ */
+.foto-evento {
+    background: #edf4ff center / cover no-repeat;
+    background-image: url("../../imagens/outros.jpg");
+}
+.foto-musica   { background-image: url("../../imagens/música.jpg"); }
+.foto-festival { background-image: url("../../imagens/festival.jpg"); }
+.foto-teatro   { background-image: url("../../imagens/teatro.jpg"); }
+.foto-esportes { background-image: url("../../imagens/esportes.jpg"); }
+.foto-comedia  { background-image: url("../../imagens/comédia.jpg"); }
+.foto-outro    { background-image: url("../../imagens/outros.jpg"); }
+
+/* Tamanhos de cada lugar onde a foto aparece */
+.event-content .foto-evento { width: 100%; height: 170px; }            /* card da home/dashboard */
+.teste .foto-evento { width: 100%; height: 100%; }                      /* topo da página de detalhes */
+.ticket-event-summary .foto-evento { width: 92px; height: 70px; border-radius: 10px; flex: none; } /* modal de compra */

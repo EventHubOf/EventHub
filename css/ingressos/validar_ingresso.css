@@ -1,0 +1,14 @@
+/* Página "Validar entrada" (empresa) */
+.validador { max-width: 560px; display: flex; flex-direction: column; gap: 18px; }
+.validador-form { background: #fff; border: 1px solid #dce5f5; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 4px 16px rgba(44, 30, 107, 0.08); }
+.validador-form label { font-weight: 600; color: #202b46; }
+.validador-linha { display: flex; gap: 10px; flex-wrap: wrap; }
+.validador-linha input { flex: 1; min-width: 200px; padding: 12px; border: 1px solid #c9d5ec; border-radius: 10px; font-family: monospace; font-size: 1rem; text-transform: uppercase; }
+.validador-botao, .validador-camera { padding: 12px 20px; border: 0; border-radius: 10px; background: #3478f6; color: #fff; font-weight: 700; cursor: pointer; }
+.validador-camera { background: #eef3ff; color: #3478f6; border: 1px solid #3478f6; }
+.validador-video { width: 100%; max-height: 340px; border-radius: 16px; background: #000; object-fit: cover; }
+.validador-resultado { border-radius: 16px; padding: 20px; border: 2px solid; display: flex; flex-direction: column; gap: 6px; }
+.validador-resultado h2 { font-size: 1.3rem; }
+.validador-resultado p { font-size: 0.92rem; }
+.validador-resultado.ok { background: #eafaf0; border-color: #1e9e56; color: #14643a; }
+.validador-resultado.erro { background: #fdeeee; border-color: #d64545; color: #8f2424; }
